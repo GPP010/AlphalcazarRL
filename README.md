@@ -1,18 +1,22 @@
-# Alphalcazar
+# AlphalcazarRL
 
-An AlphaZero-style reinforcement learning engine, interactive Pygame arena, and C++17 Minimax benchmark suite for **Advanced Tic Tac Toe** — a tactical board game invented by **Adrià Balcazar**.
+> **Based on [glecko/alphalcazar](https://github.com/glecko/alphalcazar)** by **Alejandro Muelas (`@glecko`)** (with contributions from `@IrisBC` and `@LordFiddlebottom`), implementing the **Advanced Tic Tac Toe** board game invented by **Adrià Balcazar**.
+
+An AlphaZero-style reinforcement learning engine, interactive Pygame arena, and C++17 Minimax benchmark built on top of the original Alphalcazar game engine.
 
 ![Pygame board](docs/images/pygame_ui.png)
 
 > See [docs/RULES.md](docs/RULES.md) for the complete game rules (numbered pieces 1–5, edge placement, chain pushing with piece #1 and bulldozer #4, and end-of-round win evaluation).
 
-## Highlights
+## What This Project Adds
+
+Building on top of [`glecko/alphalcazar`](https://github.com/glecko/alphalcazar), **AlphalcazarRL** adds:
 
 - **Pure Self-Play AlphaZero Engine (`cpp_az/`)**: C++17 PUCT MCTS paired with a batched residual policy/value network accelerated via **Apple Accelerate (AMX)** (`cpp_az/az_engine.cpp`). Zero Minimax guidance and zero hand-crafted board evaluation heuristics are used during training.
 - **D4 Symmetry & Playout Cap Randomization (`python_deprecated/rl/az_trainer.py`)**: PyTorch training loop with a `665`-feature state encoding (current board + official 1-step movement projection), exact 8-fold dihedral (D4) state/policy augmentation, and KataGo-style playout cap randomization.
-- **C++17 Minimax Opponent & Bridge (`cpp_minmax/`)**: Preserved C++17 Minimax implementation wrapped via a thread-safe C bridge (`minmax_bridge.cpp`) with stubbed `fmt`/`spdlog` headers for standalone compilation — used both as a playable opponent and as an external read-only benchmark (D1–D4).
+- **Standalone C++17 Minimax Bridge (`cpp_minmax/`)**: Preserves the upstream C++17 Minimax implementation wrapped via a thread-safe C bridge (`minmax_bridge.cpp`) with stubbed `fmt`/`spdlog` headers and `build.sh` for standalone compilation — used both as a playable opponent and as an external read-only benchmark (D1–D4).
 - **Playable UI & Live Training Lab (`python_deprecated/`)**:
-  - `./play.sh` launches the Pygame menu to play **Human vs Human**, **Human vs AlphaZero RL**, **Human vs Minimax (D1–D5)**, or **AI vs AI**.
+  - `./play.sh` launches the updated Pygame menu to play **Human vs Human**, **Human vs AlphaZero RL**, **Human vs Minimax (D1–D5)**, or **AI vs AI**.
   - `./train.sh` launches the 6-arena live self-play visualizer (`rl_arena.py`), or run headless training with `./train.sh --headless`.
 
 ## Requirements
@@ -83,28 +87,28 @@ Archived in `afterstate_model.npz` / `afterstate_trainer.pt` (~808,920 games). P
 ## Project Structure
 
 ```text
-Alphalcazar/
+AlphalcazarRL/
 ├── play.sh                        # Builds native libs if needed and launches Pygame play menu
 ├── train.sh                       # Builds native libs if needed and launches RL Arena or headless trainer
 ├── requirements.txt               # Python dependencies (numpy, pygame, torch)
 ├── docs/
-│   ├── RULES.md                   # Complete game rules
-│   └── images/pygame_ui.png       # Board screenshot
+│   ├── RULES.md                   # Complete game rules (from glecko/alphalcazar)
+│   └── images/pygame_ui.png       # Board screenshot (from glecko/alphalcazar)
 ├── cpp_az/
 │   ├── az_engine.cpp              # C++17 PUCT MCTS + Apple Accelerate (AMX) residual network
 │   └── build.sh                   # Builds libalphalcazar_az.dylib
 ├── cpp_minmax/
-│   ├── game/                      # C++17 game rules engine
-│   ├── minmax/                    # C++17 Minimax search & evaluation
-│   ├── util/                      # ThreadPool, StaticVector, logging helpers
+│   ├── game/                      # C++17 game rules engine (from glecko/alphalcazar)
+│   ├── minmax/                    # C++17 Minimax search & evaluation (from glecko/alphalcazar)
+│   ├── util/                      # ThreadPool, StaticVector, logging helpers (from glecko/alphalcazar)
 │   ├── stubs/                     # Minimal fmt / spdlog header stubs
 │   ├── minmax_bridge.cpp          # extern "C" bridge with thread-local state cache
 │   └── build.sh                   # Builds libalphalcazar_minmax.dylib
 └── python_deprecated/
-    ├── display_game.py            # Pygame UI with player/AI/depth selector menu
+    ├── display_game.py            # Updated Pygame UI with player/AI/depth selector menu
     ├── rl_arena.py                # 6-arena live AlphaZero training visualizer
-    ├── game/                      # Python game state & rules implementation
-    ├── ui/                        # Pygame rendering helpers
+    ├── game/                      # Python game state & rules (from glecko/alphalcazar)
+    ├── ui/                        # Pygame rendering helpers (from glecko/alphalcazar)
     ├── strategies/                # Human input and ctypes C++ Minimax wrapper
     ├── rl/                        # AlphaZero trainer, C++ bridge, fast board, legacy value-net trainers
     └── rl_checkpoints/            # Trained models, resumable trainer states, and JSONL/text logs
@@ -129,6 +133,8 @@ Alphalcazar/
 
 ## Credits & Attribution
 
-- **Game Design**: Advanced Tic Tac Toe (Alphalcazar) was invented by **Adrià Balcazar**.
-- **Original Engine**: The base Python game/UI, rules documentation (`docs/RULES.md`, `docs/images/pygame_ui.png`), and core C++17 Minimax engine (`cpp_minmax/game/`, `cpp_minmax/minmax/`, `cpp_minmax/util/`) originate from the upstream Alphalcazar project.
-- **RL / AlphaZero Extensions**: The C++17 PUCT MCTS + Accelerate engine (`cpp_az/`), pure self-play training pipeline (`python_deprecated/rl/`), C++ Minimax bridge (`cpp_minmax/minmax_bridge.cpp`, `stubs/`, `build.sh`), interactive Pygame RL Arena (`rl_arena.py`), and updated launchers (`play.sh`, `train.sh`) were built by **Gerard Portillo Pujol** (`@GPP010`).
+- **Original Repository**: This project is based on **[glecko/alphalcazar](https://github.com/glecko/alphalcazar)** by **Alejandro Muelas (`@glecko`)**, with upstream contributions by `@IrisBC` and `@LordFiddlebottom`.
+  - Upstream components retained from `glecko/alphalcazar`: game rules & documentation (`docs/RULES.md`, `docs/images/pygame_ui.png`), base Python game/UI (`python_deprecated/game/`, `python_deprecated/ui/`), and core C++17 Minimax engine (`cpp_minmax/game/`, `cpp_minmax/minmax/`, `cpp_minmax/util/`).
+  - As of the reference commit, `glecko/alphalcazar` did not include a license file, so no separate license is applied to this repository.
+- **Game Design**: Advanced Tic Tac Toe (*Alphalcazar*) was invented by **Adrià Balcazar**.
+- **RL / AlphaZero Extensions**: The C++17 PUCT MCTS + Accelerate engine (`cpp_az/`), pure self-play training pipeline (`python_deprecated/rl/`), standalone C++ Minimax bridge (`cpp_minmax/minmax_bridge.cpp`, `stubs/`, `build.sh`), interactive Pygame RL Arena (`rl_arena.py`), and updated launchers (`play.sh`, `train.sh`) were built by **Gerard Portillo Pujol** (`@GPP010`).
