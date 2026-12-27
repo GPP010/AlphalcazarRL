@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Compiled native binaries (rebuild with cpp_az/build.sh and cpp_minmax/build.sh)
+*.dylib
+*.dll
+*.o
+*.obj
+*.a
+build/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo

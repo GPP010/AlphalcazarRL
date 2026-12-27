@@ -1,0 +1,750 @@
+[it    0] games     270 buf   1273 roll  1.0s | train-wr MM2   3.2 MM1   7.3 RAND  81.8 POOL   nan | loss 0.334 T 0.100
+[it    5] games    1620 buf   6549 roll  0.6s | train-wr MM2   1.8 MM1   2.4 RAND  90.8 POOL  45.9 | loss 0.235 T 0.100
+[it   10] games    2970 buf  11700 roll  0.6s | train-wr MM2   1.6 MM1   1.9 RAND  91.5 POOL  51.1 | loss 0.236 T 0.100
+[it   15] games    4320 buf  16494 roll  0.6s | train-wr MM2   2.1 MM1   2.2 RAND  92.2 POOL  52.4 | loss 0.238 T 0.099
+  EVAL it 20: std W/L/D [0, 2, 0] | rnd-open MM2 5.2% [21, 379, 0] | sto MM2 12.0% | MM1 4.5% | score 6.8 *BEST*
+[it   20] games    5670 buf  21462 roll  0.6s | train-wr MM2   2.2 MM1   2.2 RAND  92.3 POOL  53.2 | loss 0.246 T 0.099
+[it   25] games    7020 buf  26512 roll  0.6s | train-wr MM2   3.9 MM1   2.1 RAND  92.0 POOL  53.7 | loss 0.257 T 0.099
+[it   30] games    8370 buf  31506 roll  0.6s | train-wr MM2   8.8 MM1   2.3 RAND  91.9 POOL  54.5 | loss 0.259 T 0.099
+[it   35] games    9720 buf  36746 roll  0.6s | train-wr MM2  15.5 MM1   2.8 RAND  91.2 POOL  54.4 | loss 0.264 T 0.098
+  EVAL it 40: std W/L/D [1, 1, 0] | rnd-open MM2 3.5% [14, 386, 0] | sto MM2 50.0% | MM1 6.0% | score 22.1 *BEST*
+[it   40] games   11070 buf  41900 roll  0.6s | train-wr MM2  19.7 MM1   2.9 RAND  91.9 POOL  54.8 | loss 0.260 T 0.098
+[it   45] games   12420 buf  47001 roll  0.6s | train-wr MM2  20.8 MM1   3.0 RAND  91.6 POOL  54.4 | loss 0.267 T 0.098
+[it   50] games   13770 buf  52041 roll  0.6s | train-wr MM2  21.7 MM1   3.3 RAND  91.7 POOL  54.6 | loss 0.269 T 0.098
+[it   55] games   15120 buf  57057 roll  0.7s | train-wr MM2  20.3 MM1   3.4 RAND  91.7 POOL  53.6 | loss 0.271 T 0.097
+  EVAL it 60: std W/L/D [1, 1, 0] | rnd-open MM2 3.5% [14, 386, 0] | sto MM2 50.0% | MM1 6.0% | score 22.1 
+[it   60] games   16470 buf  62063 roll  0.6s | train-wr MM2  20.8 MM1   3.6 RAND  91.6 POOL  53.5 | loss 0.269 T 0.097
+[it   65] games   17820 buf  67140 roll  0.6s | train-wr MM2  20.5 MM1   4.4 RAND  91.9 POOL  52.6 | loss 0.272 T 0.097
+[it   70] games   19170 buf  72102 roll  0.6s | train-wr MM2  20.3 MM1   4.5 RAND  92.0 POOL  53.3 | loss 0.275 T 0.097
+[it   75] games   20520 buf  77527 roll  2.6s | train-wr MM2  20.9 MM1   4.4 RAND  92.1 POOL  52.4 | loss 0.277 T 0.097
+  EVAL it 80: std W/L/D [1, 1, 0] | rnd-open MM2 5.0% [20, 380, 0] | sto MM2 51.5% | MM1 7.0% | score 23.4 *BEST*
+[it   80] games   21870 buf  82630 roll  1.5s | train-wr MM2  22.6 MM1   4.6 RAND  92.1 POOL  51.5 | loss 0.274 T 0.096
+[it   85] games   23220 buf  87714 roll  1.5s | train-wr MM2  21.7 MM1   4.8 RAND  92.3 POOL  50.9 | loss 0.273 T 0.096
+[it   90] games   24570 buf  92669 roll  1.2s | train-wr MM2  21.1 MM1   5.1 RAND  92.6 POOL  50.3 | loss 0.275 T 0.096
+[it   95] games   25920 buf  97769 roll  1.7s | train-wr MM2  20.3 MM1   5.4 RAND  92.9 POOL  49.5 | loss 0.275 T 0.096
+  EVAL it 100: std W/L/D [1, 1, 0] | rnd-open MM2 5.5% [22, 378, 0] | sto MM2 50.0% | MM1 10.5% | score 23.3 
+[it  100] games   27270 buf 102943 roll  1.2s | train-wr MM2  21.0 MM1   5.9 RAND  93.1 POOL  49.7 | loss 0.274 T 0.095
+[it  105] games   28620 buf 108056 roll  1.2s | train-wr MM2  21.7 MM1   5.9 RAND  93.1 POOL  49.5 | loss 0.278 T 0.095
+[it  110] games   29970 buf 113275 roll  1.1s | train-wr MM2  22.6 MM1   6.3 RAND  93.1 POOL  49.1 | loss 0.284 T 0.095
+[it  115] games   31320 buf 118616 roll  1.1s | train-wr MM2  21.7 MM1   8.5 RAND  93.3 POOL  49.9 | loss 0.280 T 0.095
+  EVAL it 120: std W/L/D [1, 1, 0] | rnd-open MM2 5.0% [20, 380, 0] | sto MM2 52.5% | MM1 10.5% | score 23.8 *BEST*
+[it  120] games   32670 buf 123815 roll  2.2s | train-wr MM2  22.3 MM1   9.8 RAND  93.3 POOL  49.9 | loss 0.280 T 0.094
+[it  125] games   34020 buf 128987 roll  0.6s | train-wr MM2  22.5 MM1  12.9 RAND  93.5 POOL  49.9 | loss 0.282 T 0.094
+[it  130] games   35370 buf 134147 roll  0.7s | train-wr MM2  22.3 MM1  14.1 RAND  93.7 POOL  49.4 | loss 0.281 T 0.094
+[it  135] games   36720 buf 139241 roll  0.6s | train-wr MM2  22.9 MM1  16.8 RAND  93.9 POOL  50.1 | loss 0.284 T 0.094
+  EVAL it 140: std W/L/D [1, 1, 0] | rnd-open MM2 5.2% [21, 379, 0] | sto MM2 51.5% | MM1 14.0% | score 23.6 
+[it  140] games   38070 buf 144467 roll  0.7s | train-wr MM2  22.3 MM1  18.5 RAND  93.7 POOL  50.2 | loss 0.281 T 0.093
+[it  145] games   39420 buf 149738 roll  0.5s | train-wr MM2  21.4 MM1  20.4 RAND  94.1 POOL  50.6 | loss 0.287 T 0.093
+[it  150] games   40770 buf 154894 roll  0.6s | train-wr MM2  21.7 MM1  22.1 RAND  93.9 POOL  51.0 | loss 0.275 T 0.093
+[it  155] games   42120 buf 160109 roll  0.5s | train-wr MM2  22.0 MM1  23.0 RAND  94.3 POOL  51.3 | loss 0.282 T 0.093
+  EVAL it 160: std W/L/D [1, 1, 0] | rnd-open MM2 5.2% [21, 379, 0] | sto MM2 50.5% | MM1 10.5% | score 23.3 
+[it  160] games   43470 buf 165208 roll  0.5s | train-wr MM2  23.3 MM1  23.6 RAND  94.2 POOL  51.9 | loss 0.285 T 0.093
+[it  165] games   44820 buf 170354 roll  0.6s | train-wr MM2  22.7 MM1  23.8 RAND  94.4 POOL  52.3 | loss 0.279 T 0.092
+[it  170] games   46170 buf 175467 roll  0.5s | train-wr MM2  20.8 MM1  23.9 RAND  94.5 POOL  52.7 | loss 0.285 T 0.092
+[it  175] games   47520 buf 180584 roll  0.5s | train-wr MM2  21.9 MM1  24.1 RAND  94.3 POOL  52.7 | loss 0.280 T 0.092
+  EVAL it 180: std W/L/D [1, 1, 0] | rnd-open MM2 6.2% [25, 375, 0] | sto MM2 50.0% | MM1 13.5% | score 23.8 
+[it  180] games   48870 buf 185701 roll  0.5s | train-wr MM2  23.8 MM1  25.6 RAND  94.5 POOL  52.9 | loss 0.277 T 0.092
+[it  185] games   50220 buf 190731 roll  0.5s | train-wr MM2  23.8 MM1  25.4 RAND  94.7 POOL  53.3 | loss 0.285 T 0.091
+[it  190] games   51570 buf 195684 roll  0.6s | train-wr MM2  22.2 MM1  25.2 RAND  95.1 POOL  53.9 | loss 0.280 T 0.091
+[it  195] games   52920 buf 200880 roll  0.6s | train-wr MM2  22.3 MM1  25.2 RAND  95.0 POOL  53.7 | loss 0.287 T 0.091
+  EVAL it 200: std W/L/D [1, 1, 0] | rnd-open MM2 6.8% [27, 373, 0] | sto MM2 49.5% | MM1 12.0% | score 23.9 *BEST*
+[it  200] games   54270 buf 206029 roll  0.6s | train-wr MM2  22.7 MM1  24.7 RAND  94.9 POOL  53.9 | loss 0.276 T 0.091
+[it  205] games   55620 buf 211065 roll  0.5s | train-wr MM2  21.9 MM1  24.9 RAND  94.7 POOL  53.8 | loss 0.281 T 0.090
+[it  210] games   56970 buf 216299 roll  0.6s | train-wr MM2  22.9 MM1  25.4 RAND  94.7 POOL  53.9 | loss 0.278 T 0.090
+[it  215] games   58320 buf 221472 roll  0.6s | train-wr MM2  21.7 MM1  25.5 RAND  95.0 POOL  53.7 | loss 0.284 T 0.090
+  EVAL it 220: std W/L/D [1, 1, 0] | rnd-open MM2 8.0% [32, 368, 0] | sto MM2 50.0% | MM1 13.5% | score 24.8 *BEST*
+[it  220] games   59670 buf 226473 roll  0.5s | train-wr MM2  21.8 MM1  24.8 RAND  95.1 POOL  53.2 | loss 0.283 T 0.090
+[it  225] games   61020 buf 231784 roll  0.6s | train-wr MM2  23.8 MM1  24.8 RAND  95.2 POOL  53.9 | loss 0.281 T 0.090
+[it  230] games   62370 buf 236972 roll  0.6s | train-wr MM2  23.9 MM1  25.7 RAND  95.3 POOL  53.5 | loss 0.278 T 0.089
+[it  235] games   63720 buf 242092 roll  0.5s | train-wr MM2  23.6 MM1  27.0 RAND  95.3 POOL  54.1 | loss 0.278 T 0.089
+  EVAL it 240: std W/L/D [2, 0, 0] | rnd-open MM2 6.8% [27, 373, 0] | sto MM2 73.0% | MM1 14.5% | score 36.0 *BEST*
+[it  240] games   65070 buf 247209 roll  0.6s | train-wr MM2  22.2 MM1  27.7 RAND  95.3 POOL  53.7 | loss 0.285 T 0.089
+[it  245] games   66420 buf 252274 roll  0.6s | train-wr MM2  23.5 MM1  28.7 RAND  95.2 POOL  53.7 | loss 0.283 T 0.089
+[it  250] games   67770 buf 257740 roll  0.6s | train-wr MM2  23.9 MM1  28.7 RAND  95.4 POOL  53.0 | loss 0.283 T 0.088
+[it  255] games   69120 buf 262954 roll  0.6s | train-wr MM2  21.5 MM1  29.5 RAND  95.7 POOL  51.9 | loss 0.278 T 0.088
+  EVAL it 260: std W/L/D [1, 1, 0] | rnd-open MM2 8.2% [33, 367, 0] | sto MM2 58.0% | MM1 16.0% | score 27.3 
+[it  260] games   70470 buf 268116 roll  0.6s | train-wr MM2  22.5 MM1  29.2 RAND  95.7 POOL  51.8 | loss 0.280 T 0.088
+[it  265] games   71820 buf 273182 roll  0.5s | train-wr MM2  24.9 MM1  28.9 RAND  95.7 POOL  51.5 | loss 0.280 T 0.088
+[it  270] games   73170 buf 278199 roll  0.6s | train-wr MM2  26.8 MM1  29.0 RAND  95.9 POOL  52.3 | loss 0.284 T 0.087
+[it  275] games   74520 buf 283391 roll  0.6s | train-wr MM2  26.8 MM1  28.9 RAND  96.1 POOL  50.8 | loss 0.279 T 0.087
+  EVAL it 280: std W/L/D [2, 0, 0] | rnd-open MM2 7.2% [29, 371, 0] | sto MM2 73.5% | MM1 16.0% | score 36.4 *BEST*
+[it  280] games   75870 buf 288500 roll  0.6s | train-wr MM2  25.4 MM1  28.9 RAND  96.2 POOL  49.5 | loss 0.280 T 0.087
+[it  285] games   77220 buf 293701 roll  0.6s | train-wr MM2  25.0 MM1  27.9 RAND  96.3 POOL  49.1 | loss 0.283 T 0.087
+[it  290] games   78570 buf 298835 roll  0.6s | train-wr MM2  25.2 MM1  28.2 RAND  96.3 POOL  48.9 | loss 0.281 T 0.086
+[it  295] games   79920 buf 304106 roll  0.6s | train-wr MM2  23.7 MM1  28.4 RAND  96.1 POOL  48.1 | loss 0.282 T 0.086
+  EVAL it 300: std W/L/D [2, 0, 0] | rnd-open MM2 8.5% [34, 366, 0] | sto MM2 78.0% | MM1 18.0% | score 38.5 *BEST*
+[it  300] games   81270 buf 309454 roll  0.7s | train-wr MM2  26.2 MM1  29.9 RAND  95.7 POOL  48.5 | loss 0.279 T 0.086
+[it  305] games   82620 buf 314816 roll  0.6s | train-wr MM2  27.1 MM1  30.7 RAND  95.7 POOL  49.4 | loss 0.279 T 0.086
+[it  310] games   83970 buf 320346 roll  0.6s | train-wr MM2  27.7 MM1  31.3 RAND  95.7 POOL  49.7 | loss 0.281 T 0.086
+[it  315] games   85320 buf 325714 roll  0.6s | train-wr MM2  29.3 MM1  31.4 RAND  95.7 POOL  49.5 | loss 0.282 T 0.085
+  EVAL it 320: std W/L/D [1, 1, 0] | rnd-open MM2 6.5% [26, 374, 0] | sto MM2 67.5% | MM1 16.0% | score 29.1 
+[it  320] games   86670 buf 331218 roll  0.6s | train-wr MM2  28.3 MM1  32.0 RAND  95.9 POOL  49.5 | loss 0.282 T 0.085
+[it  325] games   88020 buf 336781 roll  0.6s | train-wr MM2  29.1 MM1  33.2 RAND  95.9 POOL  48.8 | loss 0.283 T 0.085
+[it  330] games   89370 buf 342235 roll  1.4s | train-wr MM2  30.0 MM1  33.9 RAND  95.9 POOL  49.4 | loss 0.285 T 0.085
+[it  335] games   90720 buf 347742 roll  0.7s | train-wr MM2  30.8 MM1  34.4 RAND  95.9 POOL  49.5 | loss 0.280 T 0.084
+  EVAL it 340: std W/L/D [1, 1, 0] | rnd-open MM2 7.2% [29, 371, 0] | sto MM2 73.0% | MM1 18.0% | score 31.2 
+[it  340] games   92070 buf 353229 roll  0.7s | train-wr MM2  32.2 MM1  34.9 RAND  96.0 POOL  50.9 | loss 0.281 T 0.084
+[it  345] games   93420 buf 358617 roll  0.7s | train-wr MM2  32.3 MM1  34.4 RAND  96.0 POOL  51.2 | loss 0.283 T 0.084
+[it  350] games   94770 buf 364341 roll  0.6s | train-wr MM2  32.6 MM1  34.3 RAND  95.7 POOL  51.1 | loss 0.282 T 0.084
+[it  355] games   96120 buf 369948 roll  0.6s | train-wr MM2  34.9 MM1  35.7 RAND  95.8 POOL  50.9 | loss 0.286 T 0.083
+  EVAL it 360: std W/L/D [2, 0, 0] | rnd-open MM2 8.2% [33, 367, 0] | sto MM2 100.0% | MM1 14.5% | score 45.0 *BEST*
+[it  360] games   97470 buf 375431 roll  0.6s | train-wr MM2  38.9 MM1  35.9 RAND  95.5 POOL  50.8 | loss 0.289 T 0.083
+[it  365] games   98820 buf 381057 roll  1.6s | train-wr MM2  42.5 MM1  36.0 RAND  95.6 POOL  51.3 | loss 0.289 T 0.083
+[it  370] games  100170 buf 386442 roll  0.7s | train-wr MM2  43.7 MM1  36.4 RAND  95.5 POOL  52.3 | loss 0.290 T 0.083
+[it  375] games  101520 buf 391798 roll  0.7s | train-wr MM2  43.3 MM1  37.2 RAND  95.7 POOL  52.3 | loss 0.284 T 0.083
+  EVAL it 380: std W/L/D [2, 0, 0] | rnd-open MM2 9.0% [36, 364, 0] | sto MM2 100.0% | MM1 12.0% | score 45.4 *BEST*
+[it  380] games  102870 buf 397327 roll  0.7s | train-wr MM2  43.3 MM1  37.3 RAND  95.7 POOL  52.7 | loss 0.290 T 0.082
+[it  385] games  104220 buf 400000 roll  0.6s | train-wr MM2  44.5 MM1  37.7 RAND  95.7 POOL  53.5 | loss 0.291 T 0.082
+[it  390] games  105570 buf 400000 roll  0.7s | train-wr MM2  45.5 MM1  38.1 RAND  96.0 POOL  54.0 | loss 0.288 T 0.082
+[it  395] games  106920 buf 400000 roll  0.7s | train-wr MM2  45.0 MM1  38.1 RAND  96.1 POOL  54.3 | loss 0.287 T 0.082
+  EVAL it 400: std W/L/D [2, 0, 0] | rnd-open MM2 9.0% [36, 364, 0] | sto MM2 100.0% | MM1 14.5% | score 45.4 
+[it  400] games  108270 buf 400000 roll  0.7s | train-wr MM2  46.4 MM1  38.6 RAND  95.9 POOL  55.1 | loss 0.294 T 0.081
+[it  405] games  109620 buf 400000 roll  0.7s | train-wr MM2  44.9 MM1  38.9 RAND  96.2 POOL  56.5 | loss 0.289 T 0.081
+[it  410] games  110970 buf 400000 roll  0.7s | train-wr MM2  43.9 MM1  39.3 RAND  96.3 POOL  56.9 | loss 0.292 T 0.081
+[it  415] games  112320 buf 400000 roll  0.7s | train-wr MM2  44.0 MM1  39.1 RAND  96.3 POOL  57.6 | loss 0.291 T 0.081
+  EVAL it 420: std W/L/D [2, 0, 0] | rnd-open MM2 10.2% [41, 359, 0] | sto MM2 100.0% | MM1 17.5% | score 46.1 *BEST*
+[it  420] games  113670 buf 400000 roll  0.7s | train-wr MM2  44.3 MM1  38.9 RAND  96.0 POOL  58.0 | loss 0.298 T 0.080
+[it  425] games  115020 buf 400000 roll  0.6s | train-wr MM2  46.1 MM1  38.5 RAND  95.8 POOL  58.3 | loss 0.295 T 0.080
+[it  430] games  116370 buf 400000 roll  0.6s | train-wr MM2  45.9 MM1  39.0 RAND  96.0 POOL  57.3 | loss 0.296 T 0.080
+[it  435] games  117720 buf 400000 roll  0.6s | train-wr MM2  46.6 MM1  39.2 RAND  95.8 POOL  57.7 | loss 0.294 T 0.080
+  EVAL it 440: std W/L/D [2, 0, 0] | rnd-open MM2 9.0% [36, 364, 0] | sto MM2 100.0% | MM1 15.5% | score 45.4 
+[it  440] games  119070 buf 400000 roll  0.6s | train-wr MM2  45.4 MM1  39.0 RAND  95.7 POOL  58.3 | loss 0.291 T 0.079
+[it  445] games  120420 buf 400000 roll  0.6s | train-wr MM2  46.1 MM1  38.5 RAND  95.8 POOL  58.3 | loss 0.298 T 0.079
+[it  450] games  121770 buf 400000 roll  0.6s | train-wr MM2  45.4 MM1  39.3 RAND  95.7 POOL  57.7 | loss 0.292 T 0.079
+[it  455] games  123120 buf 400000 roll  0.8s | train-wr MM2  43.9 MM1  39.3 RAND  95.8 POOL  56.9 | loss 0.295 T 0.079
+  EVAL it 460: std W/L/D [2, 0, 0] | rnd-open MM2 9.5% [38, 362, 0] | sto MM2 100.0% | MM1 20.5% | score 45.7 
+[it  460] games  124470 buf 400000 roll  0.6s | train-wr MM2  45.3 MM1  40.4 RAND  96.1 POOL  56.5 | loss 0.294 T 0.079
+[it  465] games  125820 buf 400000 roll  0.6s | train-wr MM2  46.9 MM1  41.3 RAND  96.1 POOL  56.5 | loss 0.294 T 0.078
+[it  470] games  127170 buf 400000 roll  0.7s | train-wr MM2  48.7 MM1  40.2 RAND  96.4 POOL  56.6 | loss 0.296 T 0.078
+[it  475] games  128520 buf 400000 roll  0.7s | train-wr MM2  46.3 MM1  41.1 RAND  96.3 POOL  56.1 | loss 0.300 T 0.078
+  EVAL it 480: std W/L/D [2, 0, 0] | rnd-open MM2 8.4% [33, 366, 1] | sto MM2 100.0% | MM1 19.0% | score 45.0 
+[it  480] games  129870 buf 400000 roll  0.6s | train-wr MM2  45.3 MM1  42.1 RAND  96.3 POOL  55.4 | loss 0.294 T 0.078
+[it  485] games  131220 buf 400000 roll  0.6s | train-wr MM2  46.5 MM1  42.9 RAND  96.2 POOL  56.3 | loss 0.297 T 0.077
+[it  490] games  132570 buf 400000 roll  0.7s | train-wr MM2  47.1 MM1  44.1 RAND  96.2 POOL  56.5 | loss 0.299 T 0.077
+[it  495] games  133920 buf 400000 roll  0.7s | train-wr MM2  46.7 MM1  43.5 RAND  96.1 POOL  55.6 | loss 0.296 T 0.077
+  EVAL it 500: std W/L/D [2, 0, 0] | rnd-open MM2 9.2% [37, 363, 0] | sto MM2 100.0% | MM1 18.0% | score 45.5 
+[it  500] games  135270 buf 400000 roll  0.6s | train-wr MM2  45.5 MM1  44.5 RAND  96.2 POOL  54.9 | loss 0.297 T 0.077
+[it  505] games  136620 buf 400000 roll  0.6s | train-wr MM2  45.2 MM1  45.3 RAND  96.0 POOL  54.5 | loss 0.298 T 0.076
+[it  510] games  137970 buf 400000 roll  0.6s | train-wr MM2  45.7 MM1  45.5 RAND  96.1 POOL  54.0 | loss 0.301 T 0.076
+[it  515] games  139320 buf 400000 roll  0.6s | train-wr MM2  45.4 MM1  46.5 RAND  96.0 POOL  54.4 | loss 0.298 T 0.076
+  EVAL it 520: std W/L/D [2, 0, 0] | rnd-open MM2 9.2% [37, 363, 0] | sto MM2 100.0% | MM1 17.5% | score 45.5 
+[it  520] games  140670 buf 400000 roll  0.6s | train-wr MM2  45.6 MM1  46.7 RAND  96.1 POOL  53.7 | loss 0.294 T 0.076
+[it  525] games  142020 buf 400000 roll  0.7s | train-wr MM2  45.1 MM1  47.3 RAND  96.1 POOL  52.7 | loss 0.294 T 0.076
+[it  530] games  143370 buf 400000 roll  0.6s | train-wr MM2  43.6 MM1  47.5 RAND  96.5 POOL  52.9 | loss 0.295 T 0.075
+[it  535] games  144720 buf 400000 roll  0.6s | train-wr MM2  43.5 MM1  47.4 RAND  96.7 POOL  52.6 | loss 0.297 T 0.075
+  EVAL it 540: std W/L/D [2, 0, 0] | rnd-open MM2 10.0% [40, 360, 0] | sto MM2 100.0% | MM1 17.0% | score 46.0 
+[it  540] games  146070 buf 400000 roll  0.7s | train-wr MM2  45.4 MM1  48.1 RAND  96.6 POOL  53.4 | loss 0.296 T 0.075
+[it  545] games  147420 buf 400000 roll  0.6s | train-wr MM2  46.9 MM1  48.3 RAND  96.7 POOL  53.3 | loss 0.297 T 0.075
+[it  550] games  148770 buf 400000 roll  0.7s | train-wr MM2  47.3 MM1  49.3 RAND  96.7 POOL  53.4 | loss 0.298 T 0.074
+[it  555] games  150120 buf 400000 roll  0.7s | train-wr MM2  47.3 MM1  49.7 RAND  96.8 POOL  52.9 | loss 0.294 T 0.074
+  EVAL it 560: std W/L/D [2, 0, 0] | rnd-open MM2 10.2% [41, 359, 0] | sto MM2 100.0% | MM1 19.5% | score 46.1 
+[it  560] games  151470 buf 400000 roll  0.6s | train-wr MM2  47.0 MM1  49.7 RAND  96.9 POOL  53.3 | loss 0.297 T 0.074
+[it  565] games  152820 buf 400000 roll  0.7s | train-wr MM2  46.5 MM1  49.9 RAND  96.8 POOL  54.0 | loss 0.297 T 0.074
+[it  570] games  154170 buf 400000 roll  0.6s | train-wr MM2  48.4 MM1  51.0 RAND  96.8 POOL  54.1 | loss 0.295 T 0.073
+[it  575] games  155520 buf 400000 roll  0.6s | train-wr MM2  46.0 MM1  51.6 RAND  96.9 POOL  54.4 | loss 0.297 T 0.073
+  EVAL it 580: std W/L/D [2, 0, 0] | rnd-open MM2 12.5% [50, 350, 0] | sto MM2 100.0% | MM1 19.0% | score 47.5 *BEST*
+[it  580] games  156870 buf 400000 roll  0.6s | train-wr MM2  45.8 MM1  51.8 RAND  97.0 POOL  55.1 | loss 0.295 T 0.073
+[it  585] games  158220 buf 400000 roll  0.6s | train-wr MM2  47.7 MM1  51.9 RAND  97.1 POOL  54.5 | loss 0.294 T 0.073
+[it  590] games  159570 buf 400000 roll  0.6s | train-wr MM2  48.1 MM1  52.6 RAND  97.2 POOL  54.4 | loss 0.297 T 0.072
+[it  595] games  160920 buf 400000 roll  0.6s | train-wr MM2  49.3 MM1  51.1 RAND  97.1 POOL  54.1 | loss 0.292 T 0.072
+  EVAL it 600: std W/L/D [2, 0, 0] | rnd-open MM2 10.8% [43, 357, 0] | sto MM2 99.0% | MM1 20.0% | score 46.1 
+[it  600] games  162270 buf 400000 roll  0.7s | train-wr MM2  49.3 MM1  50.9 RAND  97.2 POOL  53.7 | loss 0.291 T 0.072
+[it  605] games  163620 buf 400000 roll  0.6s | train-wr MM2  47.3 MM1  50.9 RAND  97.1 POOL  53.6 | loss 0.300 T 0.072
+[it  610] games  164970 buf 400000 roll  0.6s | train-wr MM2  46.0 MM1  50.8 RAND  97.2 POOL  53.7 | loss 0.294 T 0.072
+[it  615] games  166320 buf 400000 roll  0.6s | train-wr MM2  45.7 MM1  51.3 RAND  97.1 POOL  54.5 | loss 0.298 T 0.071
+  EVAL it 620: std W/L/D [2, 0, 0] | rnd-open MM2 10.8% [43, 357, 0] | sto MM2 100.0% | MM1 25.0% | score 46.5 
+[it  620] games  167670 buf 400000 roll  0.6s | train-wr MM2  47.9 MM1  50.3 RAND  97.3 POOL  54.1 | loss 0.292 T 0.071
+[it  625] games  169020 buf 400000 roll  0.6s | train-wr MM2  46.5 MM1  50.1 RAND  97.1 POOL  53.3 | loss 0.288 T 0.071
+[it  630] games  170370 buf 400000 roll  0.6s | train-wr MM2  46.1 MM1  50.4 RAND  97.1 POOL  52.6 | loss 0.300 T 0.071
+[it  635] games  171720 buf 400000 roll  0.6s | train-wr MM2  45.5 MM1  50.5 RAND  97.3 POOL  52.9 | loss 0.291 T 0.070
+  EVAL it 640: std W/L/D [2, 0, 0] | rnd-open MM2 11.8% [47, 353, 0] | sto MM2 100.0% | MM1 21.0% | score 47.0 
+[it  640] games  173070 buf 400000 roll  0.6s | train-wr MM2  44.9 MM1  51.5 RAND  97.2 POOL  52.7 | loss 0.294 T 0.070
+[it  645] games  174420 buf 400000 roll  0.6s | train-wr MM2  43.9 MM1  51.9 RAND  97.4 POOL  53.0 | loss 0.289 T 0.070
+[it  650] games  175770 buf 400000 roll  0.6s | train-wr MM2  45.9 MM1  51.9 RAND  97.2 POOL  53.0 | loss 0.293 T 0.070
+[it  655] games  177120 buf 400000 roll  0.7s | train-wr MM2  47.9 MM1  52.1 RAND  97.1 POOL  52.7 | loss 0.296 T 0.069
+  EVAL it 660: std W/L/D [2, 0, 0] | rnd-open MM2 12.0% [48, 352, 0] | sto MM2 99.5% | MM1 22.5% | score 47.0 
+[it  660] games  178470 buf 400000 roll  0.6s | train-wr MM2  46.5 MM1  51.8 RAND  97.1 POOL  52.2 | loss 0.296 T 0.069
+[it  665] games  179820 buf 400000 roll  0.6s | train-wr MM2  46.4 MM1  52.1 RAND  96.9 POOL  52.7 | loss 0.294 T 0.069
+[it  670] games  181170 buf 400000 roll  0.7s | train-wr MM2  45.5 MM1  52.1 RAND  97.0 POOL  52.3 | loss 0.295 T 0.069
+[it  675] games  182520 buf 400000 roll  0.6s | train-wr MM2  44.3 MM1  51.9 RAND  96.8 POOL  53.3 | loss 0.291 T 0.069
+  EVAL it 680: std W/L/D [2, 0, 0] | rnd-open MM2 11.0% [44, 356, 0] | sto MM2 100.0% | MM1 24.0% | score 46.6 
+[it  680] games  183870 buf 400000 roll  0.6s | train-wr MM2  44.9 MM1  52.7 RAND  96.5 POOL  54.1 | loss 0.296 T 0.068
+[it  685] games  185220 buf 400000 roll  0.7s | train-wr MM2  44.6 MM1  51.9 RAND  96.6 POOL  54.4 | loss 0.287 T 0.068
+[it  690] games  186570 buf 400000 roll  0.6s | train-wr MM2  45.2 MM1  52.4 RAND  96.4 POOL  55.5 | loss 0.294 T 0.068
+[it  695] games  187920 buf 400000 roll  0.6s | train-wr MM2  46.7 MM1  52.3 RAND  96.4 POOL  55.9 | loss 0.293 T 0.068
+  EVAL it 700: std W/L/D [2, 0, 0] | rnd-open MM2 10.2% [41, 359, 0] | sto MM2 100.0% | MM1 22.5% | score 46.1 
+[it  700] games  189270 buf 400000 roll  0.6s | train-wr MM2  45.9 MM1  52.7 RAND  96.3 POOL  56.9 | loss 0.288 T 0.067
+[it  705] games  190620 buf 400000 roll  0.6s | train-wr MM2  46.4 MM1  54.3 RAND  96.6 POOL  57.5 | loss 0.292 T 0.067
+[it  710] games  191970 buf 400000 roll  0.6s | train-wr MM2  48.1 MM1  53.5 RAND  96.6 POOL  58.6 | loss 0.287 T 0.067
+[it  715] games  193320 buf 400000 roll  0.6s | train-wr MM2  49.0 MM1  53.3 RAND  96.5 POOL  60.2 | loss 0.286 T 0.067
+  EVAL it 720: std W/L/D [2, 0, 0] | rnd-open MM2 11.5% [46, 354, 0] | sto MM2 100.0% | MM1 22.0% | score 46.9 
+[it  720] games  194670 buf 400000 roll  0.7s | train-wr MM2  47.9 MM1  54.1 RAND  96.7 POOL  61.6 | loss 0.290 T 0.066
+[it  725] games  196020 buf 400000 roll  0.7s | train-wr MM2  47.7 MM1  54.6 RAND  96.7 POOL  62.7 | loss 0.283 T 0.066
+[it  730] games  197370 buf 400000 roll  0.7s | train-wr MM2  48.8 MM1  55.7 RAND  96.8 POOL  63.2 | loss 0.287 T 0.066
+[it  735] games  198720 buf 400000 roll  0.7s | train-wr MM2  48.3 MM1  54.9 RAND  96.8 POOL  63.6 | loss 0.285 T 0.066
+  EVAL it 740: std W/L/D [2, 0, 0] | rnd-open MM2 12.2% [49, 351, 0] | sto MM2 100.0% | MM1 17.5% | score 47.4 
+[it  740] games  200070 buf 400000 roll  0.6s | train-wr MM2  46.5 MM1  54.7 RAND  96.8 POOL  64.0 | loss 0.282 T 0.065
+[it  745] games  201420 buf 400000 roll  0.6s | train-wr MM2  47.3 MM1  55.6 RAND  96.9 POOL  64.3 | loss 0.280 T 0.065
+[it  750] games  202770 buf 400000 roll  0.6s | train-wr MM2  48.4 MM1  56.8 RAND  96.9 POOL  63.7 | loss 0.284 T 0.065
+[it  755] games  204120 buf 400000 roll  0.6s | train-wr MM2  48.4 MM1  56.3 RAND  96.8 POOL  63.4 | loss 0.283 T 0.065
+  EVAL it 760: std W/L/D [2, 0, 0] | rnd-open MM2 11.8% [47, 353, 0] | sto MM2 100.0% | MM1 20.0% | score 47.0 
+[it  760] games  205470 buf 400000 roll  0.6s | train-wr MM2  47.2 MM1  54.4 RAND  96.9 POOL  63.1 | loss 0.280 T 0.065
+[it  765] games  206820 buf 400000 roll  0.7s | train-wr MM2  45.7 MM1  53.9 RAND  97.1 POOL  63.5 | loss 0.281 T 0.064
+[it  770] games  208170 buf 400000 roll  0.6s | train-wr MM2  48.2 MM1  54.3 RAND  97.1 POOL  63.5 | loss 0.280 T 0.064
+[it  775] games  209520 buf 400000 roll  0.7s | train-wr MM2  48.5 MM1  54.0 RAND  97.1 POOL  63.1 | loss 0.279 T 0.064
+  EVAL it 780: std W/L/D [2, 0, 0] | rnd-open MM2 12.0% [48, 352, 0] | sto MM2 100.0% | MM1 23.0% | score 47.2 
+[it  780] games  210870 buf 400000 roll  0.6s | train-wr MM2  47.9 MM1  52.7 RAND  97.1 POOL  62.2 | loss 0.281 T 0.064
+[it  785] games  212220 buf 400000 roll  0.6s | train-wr MM2  46.1 MM1  51.6 RAND  97.1 POOL  61.4 | loss 0.283 T 0.063
+[it  790] games  213570 buf 400000 roll  0.7s | train-wr MM2  46.5 MM1  51.6 RAND  97.5 POOL  60.7 | loss 0.281 T 0.063
+[it  795] games  214920 buf 400000 roll  0.7s | train-wr MM2  48.2 MM1  53.0 RAND  97.6 POOL  60.7 | loss 0.277 T 0.063
+  EVAL it 800: std W/L/D [2, 0, 0] | rnd-open MM2 13.2% [53, 347, 0] | sto MM2 100.0% | MM1 22.0% | score 48.0 *BEST*
+[it  800] games  216270 buf 400000 roll  0.7s | train-wr MM2  50.3 MM1  53.6 RAND  97.8 POOL  60.9 | loss 0.277 T 0.063
+[it  805] games  217620 buf 400000 roll  0.6s | train-wr MM2  51.1 MM1  53.6 RAND  97.7 POOL  61.5 | loss 0.276 T 0.062
+[it  810] games  218970 buf 400000 roll  0.7s | train-wr MM2  50.3 MM1  53.1 RAND  97.6 POOL  61.1 | loss 0.273 T 0.062
+[it  815] games  220320 buf 400000 roll  0.7s | train-wr MM2  50.7 MM1  53.6 RAND  97.7 POOL  61.4 | loss 0.271 T 0.062
+  EVAL it 820: std W/L/D [2, 0, 0] | rnd-open MM2 14.2% [57, 343, 0] | sto MM2 100.0% | MM1 21.0% | score 48.5 *BEST*
+[it  820] games  221670 buf 400000 roll  0.8s | train-wr MM2  48.7 MM1  53.9 RAND  97.4 POOL  60.5 | loss 0.276 T 0.062
+[it  825] games  223020 buf 400000 roll  0.7s | train-wr MM2  48.0 MM1  54.1 RAND  97.4 POOL  60.3 | loss 0.276 T 0.061
+[it  830] games  224370 buf 400000 roll  0.6s | train-wr MM2  48.9 MM1  54.6 RAND  97.3 POOL  59.6 | loss 0.271 T 0.061
+[it  835] games  225720 buf 400000 roll  0.8s | train-wr MM2  50.9 MM1  55.1 RAND  97.3 POOL  59.6 | loss 0.274 T 0.061
+  EVAL it 840: std W/L/D [2, 0, 0] | rnd-open MM2 14.0% [56, 344, 0] | sto MM2 100.0% | MM1 20.0% | score 48.4 
+[it  840] games  227070 buf 400000 roll  0.7s | train-wr MM2  51.5 MM1  54.9 RAND  97.2 POOL  58.9 | loss 0.271 T 0.061
+[it  845] games  228420 buf 400000 roll  0.7s | train-wr MM2  51.8 MM1  56.3 RAND  97.2 POOL  60.1 | loss 0.270 T 0.061
+[it  850] games  229770 buf 400000 roll  0.8s | train-wr MM2  49.9 MM1  56.8 RAND  97.1 POOL  59.5 | loss 0.269 T 0.060
+[it  855] games  231120 buf 400000 roll  0.7s | train-wr MM2  49.7 MM1  56.9 RAND  97.0 POOL  58.6 | loss 0.269 T 0.060
+  EVAL it 860: std W/L/D [2, 0, 0] | rnd-open MM2 12.2% [49, 351, 0] | sto MM2 100.0% | MM1 24.5% | score 47.4 
+[it  860] games  232470 buf 400000 roll  0.7s | train-wr MM2  50.5 MM1  55.9 RAND  96.9 POOL  58.1 | loss 0.269 T 0.060
+[it  865] games  233820 buf 400000 roll  0.7s | train-wr MM2  49.9 MM1  56.3 RAND  97.0 POOL  57.7 | loss 0.266 T 0.060
+[it  870] games  235170 buf 400000 roll  0.7s | train-wr MM2  50.5 MM1  56.3 RAND  97.0 POOL  57.6 | loss 0.263 T 0.059
+[it  875] games  236520 buf 400000 roll  0.7s | train-wr MM2  49.7 MM1  56.2 RAND  96.9 POOL  58.8 | loss 0.267 T 0.059
+  EVAL it 880: std W/L/D [2, 0, 0] | rnd-open MM2 13.0% [52, 348, 0] | sto MM2 100.0% | MM1 23.5% | score 47.8 
+[it  880] games  237870 buf 400000 roll  0.7s | train-wr MM2  49.7 MM1  56.3 RAND  97.0 POOL  58.9 | loss 0.269 T 0.059
+[it  885] games  239220 buf 400000 roll  0.7s | train-wr MM2  49.8 MM1  56.4 RAND  97.1 POOL  58.1 | loss 0.266 T 0.059
+[it  890] games  240570 buf 400000 roll  0.8s | train-wr MM2  51.1 MM1  55.3 RAND  97.2 POOL  57.6 | loss 0.266 T 0.058
+[it  895] games  241920 buf 400000 roll  0.8s | train-wr MM2  50.3 MM1  55.9 RAND  97.5 POOL  58.8 | loss 0.267 T 0.058
+  EVAL it 900: std W/L/D [2, 0, 0] | rnd-open MM2 15.0% [60, 340, 0] | sto MM2 99.5% | MM1 27.0% | score 48.8 *BEST*
+[it  900] games  243270 buf 400000 roll  0.9s | train-wr MM2  50.1 MM1  55.7 RAND  97.3 POOL  58.3 | loss 0.263 T 0.058
+[it  905] games  244620 buf 400000 roll  0.7s | train-wr MM2  50.0 MM1  55.9 RAND  97.3 POOL  57.5 | loss 0.265 T 0.058
+[it  910] games  245970 buf 400000 roll  0.7s | train-wr MM2  49.7 MM1  54.5 RAND  97.0 POOL  58.0 | loss 0.261 T 0.058
+[it  915] games  247320 buf 400000 roll  0.7s | train-wr MM2  50.5 MM1  53.9 RAND  96.9 POOL  58.1 | loss 0.266 T 0.057
+  EVAL it 920: std W/L/D [2, 0, 0] | rnd-open MM2 12.5% [50, 350, 0] | sto MM2 100.0% | MM1 21.0% | score 47.5 
+[it  920] games  248670 buf 400000 roll  0.7s | train-wr MM2  50.2 MM1  53.3 RAND  96.8 POOL  58.1 | loss 0.261 T 0.057
+[it  925] games  250020 buf 400000 roll  0.7s | train-wr MM2  49.1 MM1  53.4 RAND  96.9 POOL  57.3 | loss 0.260 T 0.057
+[it  930] games  251370 buf 400000 roll  0.7s | train-wr MM2  49.5 MM1  53.3 RAND  96.9 POOL  56.9 | loss 0.263 T 0.057
+[it  935] games  252720 buf 400000 roll  0.7s | train-wr MM2  50.5 MM1  52.8 RAND  96.9 POOL  56.2 | loss 0.256 T 0.056
+  EVAL it 940: std W/L/D [2, 0, 0] | rnd-open MM2 12.8% [51, 349, 0] | sto MM2 99.5% | MM1 22.0% | score 47.5 
+[it  940] games  254070 buf 400000 roll  0.8s | train-wr MM2  51.1 MM1  53.3 RAND  97.0 POOL  56.3 | loss 0.267 T 0.056
+[it  945] games  255420 buf 400000 roll  0.8s | train-wr MM2  51.3 MM1  53.9 RAND  97.0 POOL  56.7 | loss 0.258 T 0.056
+[it  950] games  256770 buf 400000 roll  0.7s | train-wr MM2  49.1 MM1  53.8 RAND  97.2 POOL  56.0 | loss 0.259 T 0.056
+[it  955] games  258120 buf 400000 roll  0.8s | train-wr MM2  46.7 MM1  54.7 RAND  97.1 POOL  56.3 | loss 0.261 T 0.055
+  EVAL it 960: std W/L/D [2, 0, 0] | rnd-open MM2 15.8% [63, 337, 0] | sto MM2 100.0% | MM1 26.5% | score 49.5 *BEST*
+[it  960] games  259470 buf 400000 roll  0.7s | train-wr MM2  46.7 MM1  55.9 RAND  97.2 POOL  56.7 | loss 0.252 T 0.055
+[it  965] games  260820 buf 400000 roll  0.7s | train-wr MM2  48.3 MM1  56.5 RAND  97.1 POOL  56.9 | loss 0.254 T 0.055
+[it  970] games  262170 buf 400000 roll  0.8s | train-wr MM2  49.1 MM1  56.7 RAND  97.3 POOL  57.3 | loss 0.259 T 0.055
+[it  975] games  263520 buf 400000 roll  0.8s | train-wr MM2  47.8 MM1  57.1 RAND  97.3 POOL  57.6 | loss 0.257 T 0.054
+  EVAL it 980: std W/L/D [2, 0, 0] | rnd-open MM2 13.0% [52, 348, 0] | sto MM2 100.0% | MM1 25.0% | score 47.8 
+[it  980] games  264870 buf 400000 roll  0.8s | train-wr MM2  49.7 MM1  56.9 RAND  97.3 POOL  58.6 | loss 0.253 T 0.054
+[it  985] games  266220 buf 400000 roll  0.7s | train-wr MM2  52.6 MM1  55.9 RAND  97.2 POOL  57.8 | loss 0.250 T 0.054
+[it  990] games  267570 buf 400000 roll  0.8s | train-wr MM2  51.5 MM1  55.9 RAND  97.0 POOL  58.3 | loss 0.254 T 0.054
+[it  995] games  268920 buf 400000 roll  0.7s | train-wr MM2  49.5 MM1  57.1 RAND  96.9 POOL  57.7 | loss 0.256 T 0.054
+  EVAL it 1000: std W/L/D [2, 0, 0] | rnd-open MM2 13.8% [55, 345, 0] | sto MM2 100.0% | MM1 26.0% | score 48.2 
+[it 1000] games  270270 buf 400000 roll  0.8s | train-wr MM2  47.5 MM1  56.7 RAND  96.9 POOL  58.9 | loss 0.255 T 0.053
+[it 1005] games  271620 buf 400000 roll  0.8s | train-wr MM2  48.9 MM1  56.4 RAND  96.8 POOL  58.5 | loss 0.253 T 0.053
+[it 1010] games  272970 buf 400000 roll  0.8s | train-wr MM2  51.4 MM1  55.8 RAND  96.9 POOL  58.1 | loss 0.255 T 0.053
+[it 1015] games  274320 buf 400000 roll  0.8s | train-wr MM2  51.3 MM1  56.7 RAND  96.9 POOL  58.2 | loss 0.254 T 0.053
+  EVAL it 1020: std W/L/D [2, 0, 0] | rnd-open MM2 13.8% [55, 345, 0] | sto MM2 100.0% | MM1 27.5% | score 48.2 
+[it 1020] games  275670 buf 400000 roll  0.8s | train-wr MM2  51.2 MM1  57.6 RAND  97.1 POOL  57.2 | loss 0.255 T 0.052
+[it 1025] games  277020 buf 400000 roll  0.9s | train-wr MM2  53.2 MM1  58.2 RAND  97.3 POOL  57.1 | loss 0.255 T 0.052
+[it 1030] games  278370 buf 400000 roll  0.9s | train-wr MM2  51.9 MM1  57.1 RAND  97.5 POOL  56.1 | loss 0.249 T 0.052
+[it 1035] games  279720 buf 400000 roll  0.9s | train-wr MM2  51.0 MM1  57.1 RAND  97.5 POOL  55.5 | loss 0.249 T 0.052
+  EVAL it 1040: std W/L/D [2, 0, 0] | rnd-open MM2 14.8% [59, 341, 0] | sto MM2 100.0% | MM1 24.5% | score 48.9 
+[it 1040] games  281070 buf 400000 roll  0.8s | train-wr MM2  50.5 MM1  56.9 RAND  97.5 POOL  56.3 | loss 0.254 T 0.051
+[it 1045] games  282420 buf 400000 roll  0.8s | train-wr MM2  50.1 MM1  57.0 RAND  97.5 POOL  56.9 | loss 0.250 T 0.051
+[it 1050] games  283770 buf 400000 roll  0.9s | train-wr MM2  49.5 MM1  57.3 RAND  97.6 POOL  58.7 | loss 0.248 T 0.051
+[it 1055] games  285120 buf 400000 roll  0.9s | train-wr MM2  49.7 MM1  56.7 RAND  97.7 POOL  58.4 | loss 0.249 T 0.051
+  EVAL it 1060: std W/L/D [2, 0, 0] | rnd-open MM2 14.0% [56, 344, 0] | sto MM2 99.5% | MM1 29.0% | score 48.2 
+[it 1060] games  286470 buf 400000 roll  0.8s | train-wr MM2  50.1 MM1  57.1 RAND  97.6 POOL  58.1 | loss 0.249 T 0.051
+[it 1065] games  287820 buf 400000 roll  0.9s | train-wr MM2  50.1 MM1  57.3 RAND  97.7 POOL  58.8 | loss 0.250 T 0.050
+[it 1070] games  289170 buf 400000 roll  0.9s | train-wr MM2  49.9 MM1  57.7 RAND  97.7 POOL  59.5 | loss 0.251 T 0.050
+[it 1075] games  290520 buf 400000 roll  0.9s | train-wr MM2  51.1 MM1  58.7 RAND  97.9 POOL  60.1 | loss 0.252 T 0.050
+  EVAL it 1080: std W/L/D [2, 0, 0] | rnd-open MM2 12.2% [49, 351, 0] | sto MM2 100.0% | MM1 26.5% | score 47.4 
+[it 1080] games  291870 buf 400000 roll  0.9s | train-wr MM2  50.9 MM1  58.8 RAND  97.8 POOL  59.7 | loss 0.251 T 0.050
+[it 1085] games  293220 buf 400000 roll  0.8s | train-wr MM2  51.0 MM1  59.5 RAND  97.9 POOL  59.7 | loss 0.248 T 0.049
+[it 1090] games  294570 buf 400000 roll  0.8s | train-wr MM2  52.0 MM1  59.5 RAND  97.9 POOL  60.3 | loss 0.250 T 0.049
+[it 1095] games  295920 buf 400000 roll  0.9s | train-wr MM2  50.5 MM1  59.1 RAND  98.1 POOL  60.4 | loss 0.248 T 0.049
+  EVAL it 1100: std W/L/D [2, 0, 0] | rnd-open MM2 14.8% [59, 341, 0] | sto MM2 100.0% | MM1 28.5% | score 48.9 
+[it 1100] games  297270 buf 400000 roll  0.9s | train-wr MM2  49.6 MM1  59.5 RAND  98.2 POOL  59.6 | loss 0.250 T 0.049
+[it 1105] games  298620 buf 400000 roll  0.8s | train-wr MM2  50.7 MM1  59.5 RAND  98.3 POOL  59.2 | loss 0.246 T 0.048
+[it 1110] games  299970 buf 400000 roll  0.8s | train-wr MM2  51.3 MM1  58.5 RAND  98.3 POOL  58.0 | loss 0.248 T 0.048
+[it 1115] games  301320 buf 400000 roll  0.9s | train-wr MM2  52.1 MM1  58.8 RAND  98.4 POOL  57.9 | loss 0.249 T 0.048
+  EVAL it 1120: std W/L/D [2, 0, 0] | rnd-open MM2 15.5% [62, 338, 0] | sto MM2 100.0% | MM1 27.5% | score 49.3 
+[it 1120] games  302670 buf 400000 roll  1.1s | train-wr MM2  52.6 MM1  57.8 RAND  98.3 POOL  57.3 | loss 0.246 T 0.048
+[it 1125] games  304020 buf 400000 roll  0.9s | train-wr MM2  50.6 MM1  58.2 RAND  98.4 POOL  57.6 | loss 0.246 T 0.048
+[it 1130] games  305370 buf 400000 roll  0.8s | train-wr MM2  51.6 MM1  57.5 RAND  98.4 POOL  56.5 | loss 0.247 T 0.047
+[it 1135] games  306720 buf 400000 roll  0.8s | train-wr MM2  52.1 MM1  57.6 RAND  98.3 POOL  56.6 | loss 0.247 T 0.047
+  EVAL it 1140: std W/L/D [2, 0, 0] | rnd-open MM2 14.5% [58, 342, 0] | sto MM2 100.0% | MM1 28.5% | score 48.7 
+[it 1140] games  308070 buf 400000 roll  0.9s | train-wr MM2  50.7 MM1  57.5 RAND  98.3 POOL  57.5 | loss 0.247 T 0.047
+[it 1145] games  309420 buf 400000 roll  0.8s | train-wr MM2  50.2 MM1  56.9 RAND  98.3 POOL  56.5 | loss 0.239 T 0.047
+[it 1150] games  310770 buf 400000 roll  0.9s | train-wr MM2  51.0 MM1  56.3 RAND  98.3 POOL  56.8 | loss 0.242 T 0.046
+[it 1155] games  312120 buf 400000 roll  0.9s | train-wr MM2  51.2 MM1  57.3 RAND  98.3 POOL  56.7 | loss 0.239 T 0.046
+  EVAL it 1160: std W/L/D [2, 0, 0] | rnd-open MM2 15.8% [63, 337, 0] | sto MM2 100.0% | MM1 23.0% | score 49.5 
+[it 1160] games  313470 buf 400000 roll  0.9s | train-wr MM2  50.3 MM1  56.7 RAND  98.1 POOL  56.7 | loss 0.242 T 0.046
+[it 1165] games  314820 buf 400000 roll  0.8s | train-wr MM2  50.9 MM1  56.7 RAND  98.1 POOL  57.1 | loss 0.246 T 0.046
+[it 1170] games  316170 buf 400000 roll  0.8s | train-wr MM2  50.8 MM1  57.3 RAND  98.1 POOL  57.1 | loss 0.244 T 0.045
+[it 1175] games  317520 buf 400000 roll  0.9s | train-wr MM2  52.5 MM1  56.7 RAND  98.0 POOL  57.3 | loss 0.240 T 0.045
+  EVAL it 1180: std W/L/D [2, 0, 0] | rnd-open MM2 14.2% [57, 343, 0] | sto MM2 99.5% | MM1 28.0% | score 48.4 
+[it 1180] games  318870 buf 400000 roll  0.8s | train-wr MM2  52.9 MM1  56.7 RAND  98.0 POOL  57.1 | loss 0.241 T 0.045
+[it 1185] games  320220 buf 400000 roll  0.8s | train-wr MM2  53.3 MM1  58.1 RAND  98.0 POOL  57.7 | loss 0.239 T 0.045
+[it 1190] games  321570 buf 400000 roll  0.9s | train-wr MM2  51.9 MM1  58.7 RAND  97.9 POOL  57.7 | loss 0.242 T 0.044
+[it 1195] games  322920 buf 400000 roll  0.7s | train-wr MM2  52.0 MM1  58.7 RAND  97.8 POOL  57.2 | loss 0.242 T 0.044
+  EVAL it 1200: std W/L/D [2, 0, 0] | rnd-open MM2 12.8% [51, 349, 0] | sto MM2 100.0% | MM1 23.5% | score 47.6 
+[it 1200] games  324270 buf 400000 roll  0.8s | train-wr MM2  52.9 MM1  59.3 RAND  97.9 POOL  56.7 | loss 0.244 T 0.044
+[it 1205] games  325620 buf 400000 roll  0.8s | train-wr MM2  51.1 MM1  59.0 RAND  97.8 POOL  55.9 | loss 0.239 T 0.044
+[it 1210] games  326970 buf 400000 roll  0.8s | train-wr MM2  49.2 MM1  60.5 RAND  97.7 POOL  55.5 | loss 0.238 T 0.044
+[it 1215] games  328320 buf 400000 roll  0.8s | train-wr MM2  50.1 MM1  61.1 RAND  97.7 POOL  54.8 | loss 0.245 T 0.043
+  EVAL it 1220: std W/L/D [2, 0, 0] | rnd-open MM2 14.0% [56, 344, 0] | sto MM2 100.0% | MM1 30.0% | score 48.4 
+[it 1220] games  329670 buf 400000 roll  0.8s | train-wr MM2  51.9 MM1  60.5 RAND  97.7 POOL  54.7 | loss 0.240 T 0.043
+[it 1225] games  331020 buf 400000 roll  0.8s | train-wr MM2  51.3 MM1  59.5 RAND  97.6 POOL  53.9 | loss 0.241 T 0.043
+[it 1230] games  332370 buf 400000 roll  0.8s | train-wr MM2  49.8 MM1  60.7 RAND  97.7 POOL  53.8 | loss 0.241 T 0.043
+[it 1235] games  333720 buf 400000 roll  1.0s | train-wr MM2  52.1 MM1  60.7 RAND  97.7 POOL  53.3 | loss 0.240 T 0.042
+  EVAL it 1240: std W/L/D [2, 0, 0] | rnd-open MM2 12.8% [51, 349, 0] | sto MM2 100.0% | MM1 26.0% | score 47.6 
+[it 1240] games  335070 buf 400000 roll  0.8s | train-wr MM2  53.5 MM1  61.2 RAND  97.5 POOL  52.9 | loss 0.240 T 0.042
+[it 1245] games  336420 buf 400000 roll  0.8s | train-wr MM2  53.8 MM1  60.5 RAND  97.6 POOL  53.2 | loss 0.236 T 0.042
+[it 1250] games  337770 buf 400000 roll  0.8s | train-wr MM2  51.6 MM1  60.1 RAND  97.7 POOL  54.0 | loss 0.238 T 0.042
+[it 1255] games  339120 buf 400000 roll  0.8s | train-wr MM2  50.7 MM1  59.7 RAND  97.7 POOL  54.8 | loss 0.239 T 0.041
+  EVAL it 1260: std W/L/D [2, 0, 0] | rnd-open MM2 15.5% [62, 338, 0] | sto MM2 99.5% | MM1 32.0% | score 49.1 
+[it 1260] games  340470 buf 400000 roll  0.7s | train-wr MM2  51.6 MM1  59.7 RAND  97.7 POOL  55.7 | loss 0.243 T 0.041
+[it 1265] games  341820 buf 400000 roll  0.8s | train-wr MM2  53.1 MM1  59.0 RAND  97.7 POOL  56.0 | loss 0.236 T 0.041
+[it 1270] games  343170 buf 400000 roll  0.8s | train-wr MM2  55.0 MM1  58.3 RAND  97.9 POOL  56.4 | loss 0.238 T 0.041
+[it 1275] games  344520 buf 400000 roll  0.9s | train-wr MM2  54.9 MM1  58.6 RAND  97.9 POOL  56.5 | loss 0.236 T 0.041
+  EVAL it 1280: std W/L/D [2, 0, 0] | rnd-open MM2 14.2% [57, 343, 0] | sto MM2 99.5% | MM1 30.0% | score 48.4 
+[it 1280] games  345870 buf 400000 roll  0.8s | train-wr MM2  51.3 MM1  58.0 RAND  97.9 POOL  57.4 | loss 0.236 T 0.040
+[it 1285] games  347220 buf 400000 roll  0.8s | train-wr MM2  51.3 MM1  58.7 RAND  98.0 POOL  57.2 | loss 0.243 T 0.040
+[it 1290] games  348570 buf 400000 roll  0.8s | train-wr MM2  52.3 MM1  58.9 RAND  97.9 POOL  57.4 | loss 0.238 T 0.040
+[it 1295] games  349920 buf 400000 roll  0.7s | train-wr MM2  52.3 MM1  58.9 RAND  97.9 POOL  57.8 | loss 0.238 T 0.040
+  EVAL it 1300: std W/L/D [2, 0, 0] | rnd-open MM2 13.5% [54, 346, 0] | sto MM2 100.0% | MM1 27.0% | score 48.1 
+[it 1300] games  351270 buf 400000 roll  0.8s | train-wr MM2  51.9 MM1  59.3 RAND  97.9 POOL  57.4 | loss 0.240 T 0.039
+[it 1305] games  352620 buf 400000 roll  0.8s | train-wr MM2  51.9 MM1  59.8 RAND  97.9 POOL  56.8 | loss 0.241 T 0.039
+[it 1310] games  353970 buf 400000 roll  0.8s | train-wr MM2  52.9 MM1  59.7 RAND  97.8 POOL  56.0 | loss 0.237 T 0.039
+[it 1315] games  355320 buf 400000 roll  0.8s | train-wr MM2  53.7 MM1  59.3 RAND  97.7 POOL  56.5 | loss 0.241 T 0.039
+  EVAL it 1320: std W/L/D [2, 0, 0] | rnd-open MM2 15.5% [62, 338, 0] | sto MM2 98.0% | MM1 30.5% | score 48.7 
+[it 1320] games  356670 buf 400000 roll  0.8s | train-wr MM2  52.3 MM1  60.1 RAND  97.9 POOL  56.6 | loss 0.230 T 0.038
+[it 1325] games  358020 buf 400000 roll  0.8s | train-wr MM2  52.1 MM1  59.3 RAND  97.9 POOL  56.9 | loss 0.238 T 0.038
+[it 1330] games  359370 buf 400000 roll  0.8s | train-wr MM2  52.5 MM1  59.8 RAND  97.8 POOL  57.2 | loss 0.241 T 0.038
+[it 1335] games  360720 buf 400000 roll  0.7s | train-wr MM2  50.9 MM1  59.5 RAND  97.8 POOL  56.1 | loss 0.239 T 0.038
+  EVAL it 1340: std W/L/D [2, 0, 0] | rnd-open MM2 18.2% [73, 327, 0] | sto MM2 100.0% | MM1 32.5% | score 51.0 *BEST*
+[it 1340] games  362070 buf 400000 roll  0.9s | train-wr MM2  50.1 MM1  59.4 RAND  97.9 POOL  56.4 | loss 0.238 T 0.037
+[it 1345] games  363420 buf 400000 roll  0.7s | train-wr MM2  52.1 MM1  59.7 RAND  97.9 POOL  56.9 | loss 0.240 T 0.037
+[it 1350] games  364770 buf 400000 roll  0.9s | train-wr MM2  52.7 MM1  60.1 RAND  97.9 POOL  57.9 | loss 0.239 T 0.037
+[it 1355] games  366120 buf 400000 roll  0.7s | train-wr MM2  53.1 MM1  60.8 RAND  97.8 POOL  57.8 | loss 0.236 T 0.037
+  EVAL it 1360: std W/L/D [2, 0, 0] | rnd-open MM2 18.0% [72, 328, 0] | sto MM2 99.5% | MM1 28.0% | score 50.6 
+[it 1360] games  367470 buf 400000 roll  0.9s | train-wr MM2  53.7 MM1  61.9 RAND  97.8 POOL  58.2 | loss 0.240 T 0.037
+[it 1365] games  368820 buf 400000 roll  0.8s | train-wr MM2  53.8 MM1  61.3 RAND  97.7 POOL  58.9 | loss 0.238 T 0.036
+[it 1370] games  370170 buf 400000 roll  0.8s | train-wr MM2  53.1 MM1  61.9 RAND  97.7 POOL  59.1 | loss 0.242 T 0.036
+[it 1375] games  371520 buf 400000 roll  0.8s | train-wr MM2  53.8 MM1  62.4 RAND  97.7 POOL  58.6 | loss 0.237 T 0.036
+  EVAL it 1380: std W/L/D [2, 0, 0] | rnd-open MM2 17.5% [70, 330, 0] | sto MM2 98.5% | MM1 28.5% | score 50.0 
+[it 1380] games  372870 buf 400000 roll  0.8s | train-wr MM2  52.1 MM1  61.5 RAND  97.7 POOL  58.3 | loss 0.239 T 0.036
+[it 1385] games  374220 buf 400000 roll  0.9s | train-wr MM2  54.6 MM1  61.8 RAND  97.7 POOL  58.6 | loss 0.239 T 0.035
+[it 1390] games  375570 buf 400000 roll  0.7s | train-wr MM2  55.5 MM1  59.9 RAND  97.6 POOL  58.1 | loss 0.239 T 0.035
+[it 1395] games  376920 buf 400000 roll  0.9s | train-wr MM2  54.1 MM1  60.1 RAND  97.5 POOL  59.1 | loss 0.238 T 0.035
+  EVAL it 1400: std W/L/D [2, 0, 0] | rnd-open MM2 15.0% [60, 340, 0] | sto MM2 99.0% | MM1 29.5% | score 48.7 
+[it 1400] games  378270 buf 400000 roll  0.8s | train-wr MM2  54.9 MM1  60.3 RAND  97.7 POOL  58.7 | loss 0.232 T 0.035
+[it 1405] games  379620 buf 400000 roll  0.9s | train-wr MM2  55.5 MM1  59.5 RAND  97.7 POOL  58.3 | loss 0.236 T 0.034
+[it 1410] games  380970 buf 400000 roll  0.7s | train-wr MM2  56.9 MM1  59.7 RAND  97.7 POOL  58.7 | loss 0.237 T 0.034
+[it 1415] games  382320 buf 400000 roll  0.8s | train-wr MM2  57.1 MM1  60.3 RAND  97.8 POOL  59.1 | loss 0.234 T 0.034
+  EVAL it 1420: std W/L/D [2, 0, 0] | rnd-open MM2 16.2% [65, 335, 0] | sto MM2 100.0% | MM1 29.5% | score 49.8 
+[it 1420] games  383670 buf 400000 roll  0.8s | train-wr MM2  57.3 MM1  60.1 RAND  97.9 POOL  58.7 | loss 0.233 T 0.034
+[it 1425] games  385020 buf 400000 roll  0.9s | train-wr MM2  56.2 MM1  59.9 RAND  98.1 POOL  58.5 | loss 0.242 T 0.034
+[it 1430] games  386370 buf 400000 roll  0.7s | train-wr MM2  54.5 MM1  60.1 RAND  98.1 POOL  58.9 | loss 0.235 T 0.033
+[it 1435] games  387720 buf 400000 roll  0.8s | train-wr MM2  54.6 MM1  59.5 RAND  97.9 POOL  58.9 | loss 0.238 T 0.033
+  EVAL it 1440: std W/L/D [2, 0, 0] | rnd-open MM2 16.8% [67, 333, 0] | sto MM2 100.0% | MM1 27.0% | score 50.0 
+[it 1440] games  389070 buf 400000 roll  1.4s | train-wr MM2  54.5 MM1  59.0 RAND  97.8 POOL  59.9 | loss 0.237 T 0.033
+[it 1445] games  390420 buf 400000 roll  1.4s | train-wr MM2  54.5 MM1  58.2 RAND  97.7 POOL  59.9 | loss 0.235 T 0.033
+[it 1450] games  391770 buf 400000 roll  0.6s | train-wr MM2  54.4 MM1  58.4 RAND  97.7 POOL  60.3 | loss 0.235 T 0.032
+[it 1455] games  393120 buf 400000 roll  0.6s | train-wr MM2  54.0 MM1  56.4 RAND  97.7 POOL  60.6 | loss 0.238 T 0.032
+  EVAL it 1460: std W/L/D [2, 0, 0] | rnd-open MM2 17.0% [68, 332, 0] | sto MM2 99.0% | MM1 32.5% | score 49.9 
+[it 1460] games  394470 buf 400000 roll  0.6s | train-wr MM2  53.3 MM1  57.0 RAND  97.6 POOL  60.9 | loss 0.237 T 0.032
+[it 1465] games  395820 buf 400000 roll  0.5s | train-wr MM2  54.9 MM1  57.7 RAND  97.8 POOL  60.7 | loss 0.235 T 0.032
+[it 1470] games  397170 buf 400000 roll  0.6s | train-wr MM2  54.3 MM1  57.7 RAND  97.7 POOL  60.9 | loss 0.236 T 0.031
+[it 1475] games  398520 buf 400000 roll  0.6s | train-wr MM2  55.2 MM1  58.1 RAND  97.7 POOL  61.8 | loss 0.238 T 0.031
+  EVAL it 1480: std W/L/D [2, 0, 0] | rnd-open MM2 17.8% [71, 329, 0] | sto MM2 99.5% | MM1 31.0% | score 50.5 
+[it 1480] games  399870 buf 400000 roll  0.7s | train-wr MM2  57.3 MM1  58.8 RAND  97.6 POOL  62.9 | loss 0.239 T 0.031
+[it 1485] games  401220 buf 400000 roll  0.6s | train-wr MM2  57.4 MM1  58.5 RAND  97.7 POOL  62.8 | loss 0.234 T 0.031
+[it 1490] games  402570 buf 400000 roll  0.6s | train-wr MM2  55.5 MM1  60.1 RAND  97.7 POOL  63.9 | loss 0.231 T 0.030
+[it 1495] games  403920 buf 400000 roll  0.7s | train-wr MM2  56.1 MM1  59.7 RAND  97.6 POOL  64.1 | loss 0.236 T 0.030
+  EVAL it 1500: std W/L/D [2, 0, 0] | rnd-open MM2 16.5% [66, 334, 0] | sto MM2 99.5% | MM1 33.0% | score 49.8 
+[it 1500] games  405270 buf 400000 roll  0.6s | train-wr MM2  57.7 MM1  60.7 RAND  97.7 POOL  63.7 | loss 0.240 T 0.030
+[it 1505] games  406620 buf 400000 roll  0.7s | train-wr MM2  55.5 MM1  60.5 RAND  97.9 POOL  63.8 | loss 0.235 T 0.030
+[it 1510] games  407970 buf 400000 roll  0.6s | train-wr MM2  54.4 MM1  60.3 RAND  97.8 POOL  62.9 | loss 0.236 T 0.030
+[it 1515] games  409320 buf 400000 roll  0.6s | train-wr MM2  54.5 MM1  59.9 RAND  97.9 POOL  63.1 | loss 0.236 T 0.030
+  EVAL it 1520: std W/L/D [2, 0, 0] | rnd-open MM2 18.2% [73, 327, 0] | sto MM2 100.0% | MM1 27.5% | score 51.0 
+[it 1520] games  410670 buf 400000 roll  0.6s | train-wr MM2  54.9 MM1  60.9 RAND  97.7 POOL  62.8 | loss 0.237 T 0.030
+[it 1525] games  412020 buf 400000 roll  0.6s | train-wr MM2  54.5 MM1  60.9 RAND  97.7 POOL  63.5 | loss 0.237 T 0.030
+[it 1530] games  413370 buf 400000 roll  0.7s | train-wr MM2  52.7 MM1  60.1 RAND  97.8 POOL  62.3 | loss 0.239 T 0.030
+[it 1535] games  414720 buf 400000 roll  0.6s | train-wr MM2  53.6 MM1  59.7 RAND  97.7 POOL  60.6 | loss 0.239 T 0.030
+  EVAL it 1540: std W/L/D [2, 0, 0] | rnd-open MM2 18.8% [75, 325, 0] | sto MM2 100.0% | MM1 29.0% | score 51.2 *BEST*
+[it 1540] games  416070 buf 400000 roll  0.6s | train-wr MM2  55.5 MM1  59.1 RAND  97.7 POOL  60.5 | loss 0.234 T 0.030
+[it 1545] games  417420 buf 400000 roll  0.7s | train-wr MM2  54.7 MM1  59.9 RAND  97.9 POOL  59.8 | loss 0.232 T 0.030
+[it 1550] games  418770 buf 400000 roll  0.7s | train-wr MM2  53.4 MM1  59.9 RAND  98.0 POOL  59.3 | loss 0.237 T 0.030
+[it 1555] games  420120 buf 400000 roll  0.7s | train-wr MM2  52.5 MM1  60.9 RAND  98.1 POOL  59.3 | loss 0.231 T 0.030
+  EVAL it 1560: std W/L/D [2, 0, 0] | rnd-open MM2 18.8% [75, 325, 0] | sto MM2 99.5% | MM1 27.5% | score 51.1 
+[it 1560] games  421470 buf 400000 roll  0.6s | train-wr MM2  52.7 MM1  62.1 RAND  98.1 POOL  58.6 | loss 0.240 T 0.030
+[it 1565] games  422820 buf 400000 roll  0.7s | train-wr MM2  54.1 MM1  62.4 RAND  97.9 POOL  58.9 | loss 0.234 T 0.030
+[it 1570] games  424170 buf 400000 roll  0.7s | train-wr MM2  54.6 MM1  61.4 RAND  98.1 POOL  59.1 | loss 0.237 T 0.030
+[it 1575] games  425520 buf 400000 roll  0.7s | train-wr MM2  54.9 MM1  61.3 RAND  97.9 POOL  59.6 | loss 0.240 T 0.030
+  EVAL it 1580: std W/L/D [2, 0, 0] | rnd-open MM2 21.8% [87, 313, 0] | sto MM2 100.0% | MM1 33.0% | score 53.0 *BEST*
+[it 1580] games  426870 buf 400000 roll  0.6s | train-wr MM2  54.1 MM1  61.1 RAND  97.7 POOL  59.0 | loss 0.234 T 0.030
+[it 1585] games  428220 buf 400000 roll  0.6s | train-wr MM2  53.9 MM1  61.5 RAND  97.8 POOL  58.3 | loss 0.232 T 0.030
+[it 1590] games  429570 buf 400000 roll  0.7s | train-wr MM2  56.0 MM1  61.1 RAND  97.8 POOL  59.5 | loss 0.232 T 0.030
+[it 1595] games  430920 buf 400000 roll  0.7s | train-wr MM2  56.9 MM1  60.3 RAND  97.9 POOL  60.1 | loss 0.235 T 0.030
+  EVAL it 1600: std W/L/D [2, 0, 0] | rnd-open MM2 17.8% [71, 329, 0] | sto MM2 98.5% | MM1 23.5% | score 50.2 
+[it 1600] games  432270 buf 400000 roll  0.7s | train-wr MM2  54.8 MM1  60.9 RAND  97.9 POOL  60.1 | loss 0.238 T 0.030
+[it 1605] games  433620 buf 400000 roll  0.6s | train-wr MM2  53.6 MM1  61.9 RAND  98.0 POOL  60.5 | loss 0.236 T 0.030
+[it 1610] games  434970 buf 400000 roll  0.7s | train-wr MM2  53.9 MM1  62.7 RAND  97.9 POOL  60.5 | loss 0.233 T 0.030
+[it 1615] games  436320 buf 400000 roll  0.7s | train-wr MM2  53.3 MM1  62.8 RAND  97.9 POOL  61.3 | loss 0.235 T 0.030
+  EVAL it 1620: std W/L/D [2, 0, 0] | rnd-open MM2 18.0% [72, 328, 0] | sto MM2 100.0% | MM1 28.0% | score 50.8 
+[it 1620] games  437670 buf 400000 roll  0.7s | train-wr MM2  55.1 MM1  63.0 RAND  97.9 POOL  62.0 | loss 0.236 T 0.030
+[it 1625] games  439020 buf 400000 roll  0.8s | train-wr MM2  54.3 MM1  63.1 RAND  98.0 POOL  62.1 | loss 0.237 T 0.030
+[it 1630] games  440370 buf 400000 roll  0.6s | train-wr MM2  54.3 MM1  63.5 RAND  98.0 POOL  62.2 | loss 0.234 T 0.030
+[it 1635] games  441720 buf 400000 roll  0.7s | train-wr MM2  55.7 MM1  64.9 RAND  98.1 POOL  62.4 | loss 0.236 T 0.030
+  EVAL it 1640: std W/L/D [2, 0, 0] | rnd-open MM2 19.5% [78, 322, 0] | sto MM2 99.0% | MM1 30.5% | score 51.4 
+[it 1640] games  443070 buf 400000 roll  0.6s | train-wr MM2  55.9 MM1  64.3 RAND  98.1 POOL  63.1 | loss 0.235 T 0.030
+[it 1645] games  444420 buf 400000 roll  0.7s | train-wr MM2  54.2 MM1  65.1 RAND  98.0 POOL  63.0 | loss 0.233 T 0.030
+[it 1650] games  445770 buf 400000 roll  0.7s | train-wr MM2  54.4 MM1  64.0 RAND  98.1 POOL  62.7 | loss 0.237 T 0.030
+[it 1655] games  447120 buf 400000 roll  0.8s | train-wr MM2  55.0 MM1  62.5 RAND  98.1 POOL  63.1 | loss 0.233 T 0.030
+  EVAL it 1660: std W/L/D [2, 0, 0] | rnd-open MM2 21.8% [87, 313, 0] | sto MM2 99.0% | MM1 36.0% | score 52.8 
+[it 1660] games  448470 buf 400000 roll  0.7s | train-wr MM2  53.9 MM1  63.0 RAND  98.2 POOL  63.0 | loss 0.233 T 0.030
+[it 1665] games  449820 buf 400000 roll  0.7s | train-wr MM2  54.0 MM1  61.9 RAND  98.1 POOL  61.7 | loss 0.237 T 0.030
+[it 1670] games  451170 buf 400000 roll  0.8s | train-wr MM2  55.7 MM1  62.3 RAND  98.1 POOL  61.5 | loss 0.235 T 0.030
+[it 1675] games  452520 buf 400000 roll  0.7s | train-wr MM2  55.4 MM1  62.8 RAND  97.9 POOL  61.5 | loss 0.233 T 0.030
+  EVAL it 1680: std W/L/D [2, 0, 0] | rnd-open MM2 19.8% [79, 321, 0] | sto MM2 98.5% | MM1 34.5% | score 51.4 
+[it 1680] games  453870 buf 400000 roll  0.7s | train-wr MM2  56.0 MM1  62.3 RAND  97.9 POOL  61.0 | loss 0.231 T 0.030
+[it 1685] games  455220 buf 400000 roll  0.8s | train-wr MM2  56.4 MM1  62.3 RAND  98.1 POOL  60.5 | loss 0.230 T 0.030
+[it 1690] games  456570 buf 400000 roll  0.7s | train-wr MM2  54.9 MM1  63.3 RAND  98.0 POOL  60.9 | loss 0.234 T 0.030
+[it 1695] games  457920 buf 400000 roll  0.7s | train-wr MM2  55.9 MM1  62.7 RAND  97.9 POOL  61.7 | loss 0.231 T 0.030
+  EVAL it 1700: std W/L/D [2, 0, 0] | rnd-open MM2 22.8% [91, 309, 0] | sto MM2 99.5% | MM1 33.0% | score 53.5 *BEST*
+[it 1700] games  459270 buf 400000 roll  0.8s | train-wr MM2  57.5 MM1  62.1 RAND  98.1 POOL  61.5 | loss 0.229 T 0.030
+[it 1705] games  460620 buf 400000 roll  0.8s | train-wr MM2  56.1 MM1  61.4 RAND  98.1 POOL  60.9 | loss 0.230 T 0.030
+[it 1710] games  461970 buf 400000 roll  0.7s | train-wr MM2  55.0 MM1  60.8 RAND  98.1 POOL  60.9 | loss 0.229 T 0.030
+[it 1715] games  463320 buf 400000 roll  0.8s | train-wr MM2  55.9 MM1  60.3 RAND  98.1 POOL  60.6 | loss 0.232 T 0.030
+  EVAL it 1720: std W/L/D [2, 0, 0] | rnd-open MM2 20.8% [83, 317, 0] | sto MM2 100.0% | MM1 31.0% | score 52.5 
+[it 1720] games  464670 buf 400000 roll  0.7s | train-wr MM2  55.7 MM1  61.2 RAND  97.7 POOL  60.7 | loss 0.231 T 0.030
+[it 1725] games  466020 buf 400000 roll  0.8s | train-wr MM2  56.1 MM1  61.4 RAND  97.7 POOL  61.3 | loss 0.232 T 0.030
+[it 1730] games  467370 buf 400000 roll  0.7s | train-wr MM2  55.5 MM1  61.1 RAND  97.6 POOL  61.5 | loss 0.229 T 0.030
+[it 1735] games  468720 buf 400000 roll  0.8s | train-wr MM2  56.5 MM1  61.7 RAND  97.7 POOL  61.4 | loss 0.230 T 0.030
+  EVAL it 1740: std W/L/D [2, 0, 0] | rnd-open MM2 18.8% [75, 325, 0] | sto MM2 99.5% | MM1 32.0% | score 51.1 
+[it 1740] games  470070 buf 400000 roll  0.8s | train-wr MM2  57.5 MM1  62.1 RAND  97.7 POOL  61.3 | loss 0.228 T 0.030
+[it 1745] games  471420 buf 400000 roll  0.8s | train-wr MM2  54.6 MM1  61.9 RAND  97.5 POOL  60.8 | loss 0.228 T 0.030
+[it 1750] games  472770 buf 400000 roll  0.8s | train-wr MM2  54.1 MM1  62.2 RAND  97.5 POOL  60.9 | loss 0.229 T 0.030
+[it 1755] games  474120 buf 400000 roll  1.0s | train-wr MM2  54.1 MM1  62.3 RAND  97.5 POOL  60.5 | loss 0.228 T 0.030
+  EVAL it 1760: std W/L/D [2, 0, 0] | rnd-open MM2 19.0% [76, 324, 0] | sto MM2 100.0% | MM1 31.5% | score 51.4 
+[it 1760] games  475470 buf 400000 roll  0.8s | train-wr MM2  56.0 MM1  62.7 RAND  97.5 POOL  60.5 | loss 0.229 T 0.030
+[it 1765] games  476820 buf 400000 roll  0.7s | train-wr MM2  56.1 MM1  61.7 RAND  97.4 POOL  61.0 | loss 0.225 T 0.030
+[it 1770] games  478170 buf 400000 roll  0.8s | train-wr MM2  55.6 MM1  61.8 RAND  97.3 POOL  61.7 | loss 0.225 T 0.030
+[it 1775] games  479520 buf 400000 roll  0.7s | train-wr MM2  55.8 MM1  60.9 RAND  97.3 POOL  62.3 | loss 0.229 T 0.030
+  EVAL it 1780: std W/L/D [2, 0, 0] | rnd-open MM2 20.0% [80, 320, 0] | sto MM2 99.0% | MM1 33.0% | score 51.7 
+[it 1780] games  480870 buf 400000 roll  0.8s | train-wr MM2  54.3 MM1  61.2 RAND  97.3 POOL  61.7 | loss 0.227 T 0.030
+[it 1785] games  482220 buf 400000 roll  0.7s | train-wr MM2  54.1 MM1  61.7 RAND  97.5 POOL  60.9 | loss 0.231 T 0.030
+[it 1790] games  483570 buf 400000 roll  0.8s | train-wr MM2  54.6 MM1  61.3 RAND  97.7 POOL  61.1 | loss 0.225 T 0.030
+[it 1795] games  484920 buf 400000 roll  0.8s | train-wr MM2  53.6 MM1  61.2 RAND  97.6 POOL  60.9 | loss 0.228 T 0.030
+  EVAL it 1800: std W/L/D [2, 0, 0] | rnd-open MM2 17.8% [71, 329, 0] | sto MM2 99.5% | MM1 30.0% | score 50.5 
+[it 1800] games  486270 buf 400000 roll  0.8s | train-wr MM2  54.8 MM1  62.1 RAND  97.7 POOL  61.7 | loss 0.226 T 0.030
+[it 1805] games  487620 buf 400000 roll  0.7s | train-wr MM2  54.9 MM1  63.0 RAND  97.8 POOL  61.1 | loss 0.225 T 0.030
+[it 1810] games  488970 buf 400000 roll  0.8s | train-wr MM2  55.2 MM1  62.8 RAND  97.7 POOL  60.9 | loss 0.227 T 0.030
+[it 1815] games  490320 buf 400000 roll  0.7s | train-wr MM2  54.2 MM1  63.0 RAND  97.7 POOL  61.1 | loss 0.223 T 0.030
+  EVAL it 1820: std W/L/D [2, 0, 0] | rnd-open MM2 20.2% [81, 319, 0] | sto MM2 98.5% | MM1 30.0% | score 51.7 
+[it 1820] games  491670 buf 400000 roll  0.8s | train-wr MM2  53.3 MM1  62.7 RAND  97.7 POOL  61.0 | loss 0.228 T 0.030
+[it 1825] games  493020 buf 400000 roll  0.8s | train-wr MM2  56.5 MM1  63.5 RAND  97.7 POOL  60.6 | loss 0.221 T 0.030
+[it 1830] games  494370 buf 400000 roll  0.8s | train-wr MM2  56.0 MM1  62.2 RAND  98.0 POOL  60.0 | loss 0.225 T 0.030
+[it 1835] games  495720 buf 400000 roll  0.8s | train-wr MM2  54.7 MM1  62.3 RAND  98.1 POOL  59.9 | loss 0.224 T 0.030
+  EVAL it 1840: std W/L/D [2, 0, 0] | rnd-open MM2 20.8% [83, 317, 0] | sto MM2 100.0% | MM1 34.0% | score 52.5 
+[it 1840] games  497070 buf 400000 roll  0.8s | train-wr MM2  54.9 MM1  61.8 RAND  98.3 POOL  60.1 | loss 0.225 T 0.030
+[it 1845] games  498420 buf 400000 roll  0.7s | train-wr MM2  53.9 MM1  62.4 RAND  98.1 POOL  59.7 | loss 0.222 T 0.030
+[it 1850] games  499770 buf 400000 roll  0.8s | train-wr MM2  56.0 MM1  61.5 RAND  98.1 POOL  59.5 | loss 0.219 T 0.030
+[it 1855] games  501120 buf 400000 roll  0.8s | train-wr MM2  55.5 MM1  61.4 RAND  98.1 POOL  59.3 | loss 0.228 T 0.030
+  EVAL it 1860: std W/L/D [2, 0, 0] | rnd-open MM2 19.2% [77, 323, 0] | sto MM2 100.0% | MM1 31.0% | score 51.5 
+[it 1860] games  502470 buf 400000 roll  0.8s | train-wr MM2  54.3 MM1  61.3 RAND  98.1 POOL  59.3 | loss 0.222 T 0.030
+[it 1865] games  503820 buf 400000 roll  0.8s | train-wr MM2  55.2 MM1  61.0 RAND  98.1 POOL  58.5 | loss 0.224 T 0.030
+[it 1870] games  505170 buf 400000 roll  0.8s | train-wr MM2  54.3 MM1  60.9 RAND  98.1 POOL  58.5 | loss 0.224 T 0.030
+[it 1875] games  506520 buf 400000 roll  0.8s | train-wr MM2  57.0 MM1  60.9 RAND  98.1 POOL  58.3 | loss 0.221 T 0.030
+  EVAL it 1880: std W/L/D [2, 0, 0] | rnd-open MM2 18.5% [74, 326, 0] | sto MM2 97.5% | MM1 31.5% | score 50.4 
+[it 1880] games  507870 buf 400000 roll  0.9s | train-wr MM2  57.3 MM1  61.4 RAND  98.3 POOL  57.1 | loss 0.219 T 0.030
+[it 1885] games  509220 buf 400000 roll  0.7s | train-wr MM2  55.2 MM1  62.3 RAND  98.3 POOL  57.4 | loss 0.223 T 0.030
+[it 1890] games  510570 buf 400000 roll  0.8s | train-wr MM2  54.5 MM1  62.7 RAND  98.1 POOL  58.5 | loss 0.222 T 0.030
+[it 1895] games  511920 buf 400000 roll  0.8s | train-wr MM2  57.1 MM1  62.8 RAND  98.2 POOL  58.5 | loss 0.216 T 0.030
+  EVAL it 1900: std W/L/D [2, 0, 0] | rnd-open MM2 19.8% [79, 321, 0] | sto MM2 98.5% | MM1 33.0% | score 51.4 
+[it 1900] games  513270 buf 400000 roll  0.8s | train-wr MM2  57.0 MM1  62.7 RAND  98.3 POOL  58.7 | loss 0.222 T 0.030
+[it 1905] games  514620 buf 400000 roll  0.8s | train-wr MM2  54.9 MM1  63.5 RAND  98.3 POOL  58.6 | loss 0.222 T 0.030
+[it 1910] games  515970 buf 400000 roll  0.9s | train-wr MM2  55.7 MM1  63.0 RAND  98.3 POOL  57.7 | loss 0.217 T 0.030
+[it 1915] games  517320 buf 400000 roll  0.8s | train-wr MM2  55.7 MM1  62.7 RAND  98.4 POOL  58.1 | loss 0.216 T 0.030
+  EVAL it 1920: std W/L/D [2, 0, 0] | rnd-open MM2 22.5% [90, 310, 0] | sto MM2 96.0% | MM1 33.5% | score 52.3 
+[it 1920] games  518670 buf 400000 roll  0.7s | train-wr MM2  54.7 MM1  61.6 RAND  98.5 POOL  58.2 | loss 0.218 T 0.030
+[it 1925] games  520020 buf 400000 roll  0.8s | train-wr MM2  57.0 MM1  61.7 RAND  98.5 POOL  57.7 | loss 0.221 T 0.030
+[it 1930] games  521370 buf 400000 roll  0.8s | train-wr MM2  57.5 MM1  61.7 RAND  98.5 POOL  57.5 | loss 0.217 T 0.030
+[it 1935] games  522720 buf 400000 roll  0.7s | train-wr MM2  56.3 MM1  61.1 RAND  98.5 POOL  57.8 | loss 0.220 T 0.030
+  EVAL it 1940: std W/L/D [2, 0, 0] | rnd-open MM2 19.5% [78, 322, 0] | sto MM2 100.0% | MM1 35.5% | score 51.7 
+[it 1940] games  524070 buf 400000 roll  0.8s | train-wr MM2  55.8 MM1  60.3 RAND  98.5 POOL  57.6 | loss 0.217 T 0.030
+[it 1945] games  525420 buf 400000 roll  0.8s | train-wr MM2  56.6 MM1  60.3 RAND  98.5 POOL  58.1 | loss 0.217 T 0.030
+[it 1950] games  526770 buf 400000 roll  0.8s | train-wr MM2  56.9 MM1  60.5 RAND  98.3 POOL  58.1 | loss 0.218 T 0.030
+[it 1955] games  528120 buf 400000 roll  0.8s | train-wr MM2  55.4 MM1  60.4 RAND  98.3 POOL  58.1 | loss 0.212 T 0.030
+  EVAL it 1960: std W/L/D [2, 0, 0] | rnd-open MM2 22.0% [88, 312, 0] | sto MM2 99.5% | MM1 33.5% | score 53.0 
+[it 1960] games  529470 buf 400000 roll  0.8s | train-wr MM2  54.7 MM1  59.7 RAND  98.2 POOL  57.7 | loss 0.217 T 0.030
+[it 1965] games  530820 buf 400000 roll  0.8s | train-wr MM2  56.5 MM1  60.1 RAND  98.3 POOL  58.4 | loss 0.215 T 0.030
+[it 1970] games  532170 buf 400000 roll  0.8s | train-wr MM2  56.3 MM1  61.1 RAND  98.3 POOL  58.4 | loss 0.218 T 0.030
+[it 1975] games  533520 buf 400000 roll  0.8s | train-wr MM2  54.5 MM1  61.4 RAND  98.2 POOL  58.7 | loss 0.216 T 0.030
+  EVAL it 1980: std W/L/D [2, 0, 0] | rnd-open MM2 23.5% [94, 306, 0] | sto MM2 100.0% | MM1 36.0% | score 54.1 *BEST*
+[it 1980] games  534870 buf 400000 roll  0.8s | train-wr MM2  54.6 MM1  61.5 RAND  98.1 POOL  58.8 | loss 0.216 T 0.030
+[it 1985] games  536220 buf 400000 roll  0.8s | train-wr MM2  56.4 MM1  61.9 RAND  98.0 POOL  58.3 | loss 0.214 T 0.030
+[it 1990] games  537570 buf 400000 roll  0.8s | train-wr MM2  57.9 MM1  61.3 RAND  98.0 POOL  58.5 | loss 0.216 T 0.030
+[it 1995] games  538920 buf 400000 roll  0.7s | train-wr MM2  56.9 MM1  61.8 RAND  97.9 POOL  58.2 | loss 0.215 T 0.030
+  EVAL it 2000: std W/L/D [1, 1, 0] | rnd-open MM2 21.8% [87, 313, 0] | sto MM2 89.5% | MM1 32.5% | score 44.9 
+[it 2000] games  540270 buf 400000 roll  0.8s | train-wr MM2  54.6 MM1  62.9 RAND  97.9 POOL  57.3 | loss 0.213 T 0.030
+[it 2005] games  541620 buf 400000 roll  0.8s | train-wr MM2  54.5 MM1  62.6 RAND  98.0 POOL  56.8 | loss 0.216 T 0.030
+[it 2010] games  542970 buf 400000 roll  0.8s | train-wr MM2  54.9 MM1  62.8 RAND  97.9 POOL  56.7 | loss 0.217 T 0.030
+[it 2015] games  544320 buf 400000 roll  0.8s | train-wr MM2  55.7 MM1  62.7 RAND  98.0 POOL  57.0 | loss 0.218 T 0.030
+  EVAL it 2020: std W/L/D [2, 0, 0] | rnd-open MM2 21.5% [86, 314, 0] | sto MM2 98.0% | MM1 31.0% | score 52.3 
+[it 2020] games  545670 buf 400000 roll  0.8s | train-wr MM2  56.2 MM1  61.5 RAND  98.0 POOL  57.4 | loss 0.211 T 0.030
+[it 2025] games  547020 buf 400000 roll  0.7s | train-wr MM2  56.1 MM1  61.4 RAND  97.8 POOL  57.7 | loss 0.215 T 0.030
+[it 2030] games  548370 buf 400000 roll  0.8s | train-wr MM2  53.8 MM1  62.7 RAND  97.8 POOL  57.9 | loss 0.219 T 0.030
+[it 2035] games  549720 buf 400000 roll  0.8s | train-wr MM2  54.9 MM1  61.5 RAND  97.5 POOL  58.5 | loss 0.219 T 0.030
+  EVAL it 2040: std W/L/D [2, 0, 0] | rnd-open MM2 21.8% [87, 313, 0] | sto MM2 95.0% | MM1 33.5% | score 51.5 
+[it 2040] games  551070 buf 400000 roll  0.8s | train-wr MM2  53.9 MM1  60.9 RAND  97.4 POOL  59.7 | loss 0.217 T 0.030
+[it 2045] games  552420 buf 400000 roll  0.8s | train-wr MM2  54.8 MM1  60.3 RAND  97.1 POOL  60.7 | loss 0.214 T 0.030
+[it 2050] games  553770 buf 400000 roll  0.8s | train-wr MM2  57.1 MM1  60.0 RAND  97.2 POOL  61.7 | loss 0.216 T 0.030
+[it 2055] games  555120 buf 400000 roll  0.9s | train-wr MM2  56.5 MM1  61.1 RAND  97.1 POOL  62.8 | loss 0.214 T 0.030
+  EVAL it 2060: std W/L/D [2, 0, 0] | rnd-open MM2 22.2% [89, 311, 0] | sto MM2 96.5% | MM1 35.5% | score 52.3 
+[it 2060] games  556470 buf 400000 roll  0.7s | train-wr MM2  55.2 MM1  61.3 RAND  97.1 POOL  63.6 | loss 0.216 T 0.030
+[it 2065] games  557820 buf 400000 roll  0.8s | train-wr MM2  54.4 MM1  61.8 RAND  97.4 POOL  63.3 | loss 0.219 T 0.030
+[it 2070] games  559170 buf 400000 roll  0.8s | train-wr MM2  56.0 MM1  62.4 RAND  97.4 POOL  63.2 | loss 0.214 T 0.030
+[it 2075] games  560520 buf 400000 roll  0.9s | train-wr MM2  55.4 MM1  61.9 RAND  97.3 POOL  63.3 | loss 0.217 T 0.030
+  EVAL it 2080: std W/L/D [2, 0, 0] | rnd-open MM2 22.0% [88, 312, 0] | sto MM2 98.5% | MM1 30.0% | score 52.8 
+[it 2080] games  561870 buf 400000 roll  0.8s | train-wr MM2  54.9 MM1  63.7 RAND  97.3 POOL  63.3 | loss 0.220 T 0.030
+[it 2085] games  563220 buf 400000 roll  0.8s | train-wr MM2  53.7 MM1  64.1 RAND  97.2 POOL  62.3 | loss 0.217 T 0.030
+[it 2090] games  564570 buf 400000 roll  0.8s | train-wr MM2  54.2 MM1  64.3 RAND  97.2 POOL  62.0 | loss 0.218 T 0.030
+[it 2095] games  565920 buf 400000 roll  0.8s | train-wr MM2  55.4 MM1  63.8 RAND  97.3 POOL  61.8 | loss 0.214 T 0.030
+  EVAL it 2100: std W/L/D [2, 0, 0] | rnd-open MM2 23.0% [92, 308, 0] | sto MM2 100.0% | MM1 37.0% | score 53.8 
+[it 2100] games  567270 buf 400000 roll  0.8s | train-wr MM2  55.8 MM1  64.9 RAND  97.4 POOL  61.1 | loss 0.213 T 0.030
+[it 2105] games  568620 buf 400000 roll  0.8s | train-wr MM2  57.6 MM1  63.9 RAND  97.3 POOL  60.4 | loss 0.217 T 0.030
+[it 2110] games  569970 buf 400000 roll  0.8s | train-wr MM2  58.3 MM1  63.7 RAND  97.3 POOL  60.1 | loss 0.216 T 0.030
+[it 2115] games  571320 buf 400000 roll  0.8s | train-wr MM2  55.7 MM1  64.1 RAND  97.1 POOL  60.3 | loss 0.215 T 0.030
+  EVAL it 2120: std W/L/D [2, 0, 0] | rnd-open MM2 23.8% [95, 305, 0] | sto MM2 99.0% | MM1 37.5% | score 54.0 
+[it 2120] games  572670 buf 400000 roll  0.7s | train-wr MM2  56.9 MM1  63.1 RAND  97.4 POOL  60.1 | loss 0.218 T 0.030
+[it 2125] games  574020 buf 400000 roll  0.9s | train-wr MM2  57.7 MM1  63.4 RAND  97.3 POOL  61.3 | loss 0.215 T 0.030
+[it 2130] games  575370 buf 400000 roll  0.8s | train-wr MM2  59.4 MM1  63.7 RAND  97.3 POOL  61.1 | loss 0.214 T 0.030
+[it 2135] games  576720 buf 400000 roll  0.8s | train-wr MM2  58.8 MM1  64.1 RAND  97.3 POOL  61.9 | loss 0.216 T 0.030
+  EVAL it 2140: std W/L/D [2, 0, 0] | rnd-open MM2 22.2% [89, 311, 0] | sto MM2 98.5% | MM1 39.0% | score 52.9 
+[it 2140] games  578070 buf 400000 roll  0.9s | train-wr MM2  56.4 MM1  63.9 RAND  97.3 POOL  63.0 | loss 0.218 T 0.030
+[it 2145] games  579420 buf 400000 roll  0.8s | train-wr MM2  57.1 MM1  63.5 RAND  97.1 POOL  63.4 | loss 0.216 T 0.030
+[it 2150] games  580770 buf 400000 roll  2.0s | train-wr MM2  58.4 MM1  63.5 RAND  97.3 POOL  63.2 | loss 0.214 T 0.030
+[it 2155] games  582120 buf 400000 roll  1.0s | train-wr MM2  57.3 MM1  63.1 RAND  97.3 POOL  62.7 | loss 0.218 T 0.030
+  EVAL it 2160: std W/L/D [2, 0, 0] | rnd-open MM2 21.8% [87, 313, 0] | sto MM2 99.0% | MM1 33.0% | score 52.8 
+[it 2160] games  583470 buf 400000 roll  0.7s | train-wr MM2  56.3 MM1  63.5 RAND  97.5 POOL  62.8 | loss 0.218 T 0.030
+[it 2165] games  584820 buf 400000 roll  0.8s | train-wr MM2  55.0 MM1  63.3 RAND  97.6 POOL  62.5 | loss 0.212 T 0.030
+[it 2170] games  586170 buf 400000 roll  0.8s | train-wr MM2  55.8 MM1  63.1 RAND  97.7 POOL  61.8 | loss 0.220 T 0.030
+[it 2175] games  587520 buf 400000 roll  0.9s | train-wr MM2  57.1 MM1  63.6 RAND  97.7 POOL  61.9 | loss 0.216 T 0.030
+  EVAL it 2180: std W/L/D [2, 0, 0] | rnd-open MM2 21.8% [87, 313, 0] | sto MM2 100.0% | MM1 39.0% | score 53.0 
+[it 2180] games  588870 buf 400000 roll  0.8s | train-wr MM2  58.1 MM1  63.6 RAND  97.7 POOL  62.1 | loss 0.215 T 0.030
+[it 2185] games  590220 buf 400000 roll  0.9s | train-wr MM2  56.9 MM1  63.3 RAND  97.9 POOL  61.7 | loss 0.216 T 0.030
+[it 2190] games  591570 buf 400000 roll  0.9s | train-wr MM2  55.6 MM1  63.7 RAND  98.0 POOL  62.2 | loss 0.217 T 0.030
+[it 2195] games  592920 buf 400000 roll  0.9s | train-wr MM2  56.7 MM1  64.2 RAND  98.1 POOL  61.5 | loss 0.215 T 0.030
+  EVAL it 2200: std W/L/D [2, 0, 0] | rnd-open MM2 23.2% [93, 307, 0] | sto MM2 98.0% | MM1 40.5% | score 53.3 
+[it 2200] games  594270 buf 400000 roll  0.8s | train-wr MM2  58.3 MM1  64.2 RAND  98.1 POOL  61.6 | loss 0.218 T 0.030
+[it 2205] games  595620 buf 400000 roll  0.8s | train-wr MM2  58.9 MM1  64.2 RAND  98.1 POOL  61.7 | loss 0.217 T 0.030
+[it 2210] games  596970 buf 400000 roll  0.8s | train-wr MM2  55.1 MM1  64.0 RAND  98.1 POOL  62.0 | loss 0.217 T 0.030
+[it 2215] games  598320 buf 400000 roll  0.7s | train-wr MM2  55.4 MM1  64.5 RAND  98.2 POOL  61.9 | loss 0.217 T 0.030
+  EVAL it 2220: std W/L/D [2, 0, 0] | rnd-open MM2 22.2% [89, 311, 0] | sto MM2 98.5% | MM1 38.0% | score 52.9 
+[it 2220] games  599670 buf 400000 roll  0.9s | train-wr MM2  56.7 MM1  65.1 RAND  98.1 POOL  62.6 | loss 0.220 T 0.030
+[it 2225] games  601020 buf 400000 roll  0.7s | train-wr MM2  55.2 MM1  64.5 RAND  98.2 POOL  62.7 | loss 0.216 T 0.030
+[it 2230] games  602370 buf 400000 roll  0.7s | train-wr MM2  56.4 MM1  64.7 RAND  98.3 POOL  61.8 | loss 0.214 T 0.030
+[it 2235] games  603720 buf 400000 roll  0.7s | train-wr MM2  56.8 MM1  63.6 RAND  98.4 POOL  61.4 | loss 0.218 T 0.030
+  EVAL it 2240: std W/L/D [2, 0, 0] | rnd-open MM2 23.5% [94, 306, 0] | sto MM2 100.0% | MM1 37.5% | score 54.1 
+[it 2240] games  605070 buf 400000 roll  0.8s | train-wr MM2  54.3 MM1  64.0 RAND  98.3 POOL  61.6 | loss 0.218 T 0.030
+[it 2245] games  606420 buf 400000 roll  0.7s | train-wr MM2  54.8 MM1  63.9 RAND  98.3 POOL  60.5 | loss 0.216 T 0.030
+[it 2250] games  607770 buf 400000 roll  0.7s | train-wr MM2  56.1 MM1  65.1 RAND  98.2 POOL  59.8 | loss 0.218 T 0.030
+[it 2255] games  609120 buf 400000 roll  0.7s | train-wr MM2  55.3 MM1  65.5 RAND  98.3 POOL  59.4 | loss 0.217 T 0.030
+  EVAL it 2260: std W/L/D [2, 0, 0] | rnd-open MM2 25.0% [100, 300, 0] | sto MM2 98.0% | MM1 35.5% | score 54.4 *BEST*
+[it 2260] games  610470 buf 400000 roll  0.8s | train-wr MM2  56.9 MM1  64.2 RAND  98.4 POOL  59.6 | loss 0.213 T 0.030
+[it 2265] games  611820 buf 400000 roll  0.8s | train-wr MM2  58.7 MM1  64.9 RAND  98.3 POOL  59.7 | loss 0.218 T 0.030
+[it 2270] games  613170 buf 400000 roll  0.6s | train-wr MM2  58.1 MM1  63.2 RAND  98.5 POOL  60.1 | loss 0.214 T 0.030
+[it 2275] games  614520 buf 400000 roll  0.7s | train-wr MM2  58.3 MM1  63.7 RAND  98.3 POOL  59.3 | loss 0.219 T 0.030
+  EVAL it 2280: std W/L/D [2, 0, 0] | rnd-open MM2 24.5% [98, 302, 0] | sto MM2 98.5% | MM1 34.5% | score 54.2 
+[it 2280] games  615870 buf 400000 roll  0.8s | train-wr MM2  56.7 MM1  63.9 RAND  98.3 POOL  59.5 | loss 0.216 T 0.030
+[it 2285] games  617220 buf 400000 roll  0.7s | train-wr MM2  57.6 MM1  63.1 RAND  98.3 POOL  58.3 | loss 0.218 T 0.030
+[it 2290] games  618570 buf 400000 roll  0.7s | train-wr MM2  56.9 MM1  61.5 RAND  98.3 POOL  58.2 | loss 0.218 T 0.030
+[it 2295] games  619920 buf 400000 roll  0.7s | train-wr MM2  54.3 MM1  60.0 RAND  98.1 POOL  58.5 | loss 0.220 T 0.030
+  EVAL it 2300: std W/L/D [2, 0, 0] | rnd-open MM2 22.2% [89, 311, 0] | sto MM2 99.5% | MM1 36.0% | score 53.2 
+[it 2300] games  621270 buf 400000 roll  0.7s | train-wr MM2  54.9 MM1  59.3 RAND  98.0 POOL  59.5 | loss 0.219 T 0.030
+[it 2305] games  622620 buf 400000 roll  0.7s | train-wr MM2  58.4 MM1  59.7 RAND  98.1 POOL  61.0 | loss 0.217 T 0.030
+[it 2310] games  623970 buf 400000 roll  0.8s | train-wr MM2  57.8 MM1  59.9 RAND  98.1 POOL  61.3 | loss 0.222 T 0.030
+[it 2315] games  625320 buf 400000 roll  0.8s | train-wr MM2  55.2 MM1  59.9 RAND  97.7 POOL  61.0 | loss 0.218 T 0.030
+  EVAL it 2320: std W/L/D [2, 0, 0] | rnd-open MM2 24.0% [96, 304, 0] | sto MM2 99.0% | MM1 44.0% | score 54.1 
+[it 2320] games  626670 buf 400000 roll  0.7s | train-wr MM2  55.7 MM1  59.4 RAND  97.7 POOL  60.5 | loss 0.216 T 0.030
+[it 2325] games  628020 buf 400000 roll  0.7s | train-wr MM2  56.8 MM1  60.9 RAND  97.7 POOL  60.7 | loss 0.217 T 0.030
+[it 2330] games  629370 buf 400000 roll  0.7s | train-wr MM2  58.0 MM1  61.6 RAND  97.7 POOL  61.2 | loss 0.218 T 0.030
+[it 2335] games  630720 buf 400000 roll  0.7s | train-wr MM2  57.5 MM1  62.6 RAND  97.6 POOL  60.8 | loss 0.222 T 0.030
+  EVAL it 2340: std W/L/D [2, 0, 0] | rnd-open MM2 23.5% [94, 306, 0] | sto MM2 99.5% | MM1 38.5% | score 53.9 
+[it 2340] games  632070 buf 400000 roll  0.7s | train-wr MM2  58.0 MM1  63.1 RAND  97.5 POOL  62.0 | loss 0.221 T 0.030
+[it 2345] games  633420 buf 400000 roll  0.7s | train-wr MM2  58.5 MM1  62.1 RAND  97.6 POOL  63.1 | loss 0.222 T 0.030
+[it 2350] games  634770 buf 400000 roll  0.7s | train-wr MM2  55.3 MM1  62.1 RAND  97.8 POOL  63.3 | loss 0.220 T 0.030
+[it 2355] games  636120 buf 400000 roll  0.7s | train-wr MM2  54.5 MM1  61.1 RAND  97.7 POOL  62.9 | loss 0.219 T 0.030
+  EVAL it 2360: std W/L/D [2, 0, 0] | rnd-open MM2 26.5% [106, 294, 0] | sto MM2 99.0% | MM1 43.0% | score 55.6 *BEST*
+[it 2360] games  637470 buf 400000 roll  0.7s | train-wr MM2  56.5 MM1  60.7 RAND  97.9 POOL  62.0 | loss 0.219 T 0.030
+[it 2365] games  638820 buf 400000 roll  0.7s | train-wr MM2  58.7 MM1  61.1 RAND  97.9 POOL  61.9 | loss 0.223 T 0.030
+[it 2370] games  640170 buf 400000 roll  0.7s | train-wr MM2  59.0 MM1  59.4 RAND  97.9 POOL  62.1 | loss 0.224 T 0.030
+[it 2375] games  641520 buf 400000 roll  0.8s | train-wr MM2  58.1 MM1  58.1 RAND  98.1 POOL  62.1 | loss 0.222 T 0.030
+  EVAL it 2380: std W/L/D [2, 0, 0] | rnd-open MM2 24.8% [99, 301, 0] | sto MM2 99.5% | MM1 41.5% | score 54.7 
+[it 2380] games  642870 buf 400000 roll  0.7s | train-wr MM2  56.1 MM1  58.7 RAND  98.1 POOL  61.5 | loss 0.219 T 0.030
+[it 2385] games  644220 buf 400000 roll  0.7s | train-wr MM2  55.7 MM1  59.1 RAND  98.1 POOL  60.7 | loss 0.221 T 0.030
+[it 2390] games  645570 buf 400000 roll  0.7s | train-wr MM2  57.9 MM1  58.8 RAND  97.9 POOL  61.0 | loss 0.222 T 0.030
+[it 2395] games  646920 buf 400000 roll  0.7s | train-wr MM2  55.9 MM1  59.1 RAND  97.8 POOL  61.2 | loss 0.222 T 0.030
+  EVAL it 2400: std W/L/D [2, 0, 0] | rnd-open MM2 25.8% [103, 297, 0] | sto MM2 100.0% | MM1 40.0% | score 55.5 
+[it 2400] games  648270 buf 400000 roll  0.7s | train-wr MM2  56.9 MM1  58.9 RAND  97.9 POOL  61.1 | loss 0.225 T 0.030
+[it 2405] games  649620 buf 400000 roll  0.8s | train-wr MM2  58.4 MM1  60.5 RAND  97.9 POOL  60.6 | loss 0.223 T 0.030
+[it 2410] games  650970 buf 400000 roll  0.7s | train-wr MM2  56.6 MM1  60.7 RAND  97.9 POOL  61.1 | loss 0.225 T 0.030
+[it 2415] games  652320 buf 400000 roll  0.7s | train-wr MM2  56.2 MM1  59.8 RAND  97.9 POOL  61.5 | loss 0.223 T 0.030
+  EVAL it 2420: std W/L/D [2, 0, 0] | rnd-open MM2 27.5% [110, 290, 0] | sto MM2 99.5% | MM1 39.0% | score 56.3 *BEST*
+[it 2420] games  653670 buf 400000 roll  0.7s | train-wr MM2  55.0 MM1  60.2 RAND  97.9 POOL  61.0 | loss 0.223 T 0.030
+[it 2425] games  655020 buf 400000 roll  0.7s | train-wr MM2  56.0 MM1  61.3 RAND  97.9 POOL  61.5 | loss 0.221 T 0.030
+[it 2430] games  656370 buf 400000 roll  0.7s | train-wr MM2  56.6 MM1  61.5 RAND  98.3 POOL  60.9 | loss 0.219 T 0.030
+[it 2435] games  657720 buf 400000 roll  0.7s | train-wr MM2  57.9 MM1  61.8 RAND  98.3 POOL  61.0 | loss 0.218 T 0.030
+  EVAL it 2440: std W/L/D [2, 0, 0] | rnd-open MM2 25.8% [103, 297, 0] | sto MM2 100.0% | MM1 41.5% | score 55.5 
+[it 2440] games  659070 buf 400000 roll  0.7s | train-wr MM2  57.7 MM1  62.3 RAND  98.3 POOL  61.1 | loss 0.224 T 0.030
+[it 2445] games  660420 buf 400000 roll  0.8s | train-wr MM2  58.3 MM1  61.9 RAND  98.3 POOL  62.0 | loss 0.220 T 0.030
+[it 2450] games  661770 buf 400000 roll  0.8s | train-wr MM2  58.5 MM1  63.7 RAND  98.3 POOL  62.6 | loss 0.225 T 0.030
+[it 2455] games  663120 buf 400000 roll  0.7s | train-wr MM2  57.6 MM1  64.7 RAND  98.1 POOL  62.4 | loss 0.222 T 0.030
+  EVAL it 2460: std W/L/D [2, 0, 0] | rnd-open MM2 26.0% [104, 296, 0] | sto MM2 99.0% | MM1 37.0% | score 55.3 
+[it 2460] games  664470 buf 400000 roll  0.8s | train-wr MM2  57.7 MM1  64.4 RAND  98.2 POOL  62.1 | loss 0.221 T 0.030
+[it 2465] games  665820 buf 400000 roll  0.7s | train-wr MM2  58.1 MM1  63.5 RAND  98.1 POOL  61.8 | loss 0.228 T 0.030
+[it 2470] games  667170 buf 400000 roll  0.7s | train-wr MM2  55.5 MM1  62.1 RAND  98.1 POOL  61.3 | loss 0.222 T 0.030
+[it 2475] games  668520 buf 400000 roll  0.6s | train-wr MM2  56.4 MM1  62.2 RAND  97.9 POOL  61.5 | loss 0.224 T 0.030
+  EVAL it 2480: std W/L/D [2, 0, 0] | rnd-open MM2 26.5% [106, 294, 0] | sto MM2 99.5% | MM1 40.0% | score 55.8 
+[it 2480] games  669870 buf 400000 roll  0.7s | train-wr MM2  58.3 MM1  62.6 RAND  97.9 POOL  61.7 | loss 0.222 T 0.030
+[it 2485] games  671220 buf 400000 roll  0.7s | train-wr MM2  57.5 MM1  62.4 RAND  97.7 POOL  61.8 | loss 0.222 T 0.030
+[it 2490] games  672570 buf 400000 roll  0.7s | train-wr MM2  57.5 MM1  62.1 RAND  97.7 POOL  62.7 | loss 0.221 T 0.030
+[it 2495] games  673920 buf 400000 roll  0.8s | train-wr MM2  58.0 MM1  61.6 RAND  97.8 POOL  63.3 | loss 0.220 T 0.030
+  EVAL it 2500: std W/L/D [2, 0, 0] | rnd-open MM2 27.8% [111, 289, 0] | sto MM2 99.5% | MM1 36.5% | score 56.5 *BEST*
+[it 2500] games  675270 buf 400000 roll  0.7s | train-wr MM2  58.6 MM1  61.9 RAND  97.9 POOL  62.5 | loss 0.218 T 0.030
+[it 2505] games  676620 buf 400000 roll  0.7s | train-wr MM2  59.2 MM1  62.3 RAND  97.9 POOL  62.2 | loss 0.220 T 0.030
+[it 2510] games  677970 buf 400000 roll  0.7s | train-wr MM2  59.1 MM1  62.9 RAND  97.9 POOL  62.1 | loss 0.219 T 0.030
+[it 2515] games  679320 buf 400000 roll  0.8s | train-wr MM2  58.0 MM1  63.5 RAND  97.9 POOL  61.5 | loss 0.222 T 0.030
+  EVAL it 2520: std W/L/D [2, 0, 0] | rnd-open MM2 28.7% [115, 285, 0] | sto MM2 99.5% | MM1 39.0% | score 57.1 *BEST*
+[it 2520] games  680670 buf 400000 roll  0.8s | train-wr MM2  58.2 MM1  62.0 RAND  97.9 POOL  61.4 | loss 0.221 T 0.030
+[it 2525] games  682020 buf 400000 roll  0.9s | train-wr MM2  57.5 MM1  61.3 RAND  97.9 POOL  61.1 | loss 0.219 T 0.030
+[it 2530] games  683370 buf 400000 roll  0.8s | train-wr MM2  55.3 MM1  61.7 RAND  97.7 POOL  61.3 | loss 0.221 T 0.030
+[it 2535] games  684720 buf 400000 roll  0.7s | train-wr MM2  56.7 MM1  61.8 RAND  97.7 POOL  61.0 | loss 0.219 T 0.030
+  EVAL it 2540: std W/L/D [2, 0, 0] | rnd-open MM2 26.0% [104, 296, 0] | sto MM2 100.0% | MM1 41.5% | score 55.6 
+[it 2540] games  686070 buf 400000 roll  0.7s | train-wr MM2  58.2 MM1  61.9 RAND  97.5 POOL  60.9 | loss 0.221 T 0.030
+[it 2545] games  687420 buf 400000 roll  0.7s | train-wr MM2  58.8 MM1  62.7 RAND  97.5 POOL  61.3 | loss 0.221 T 0.030
+[it 2550] games  688770 buf 400000 roll  0.8s | train-wr MM2  56.9 MM1  63.0 RAND  97.6 POOL  60.9 | loss 0.222 T 0.030
+[it 2555] games  690120 buf 400000 roll  0.7s | train-wr MM2  56.7 MM1  63.1 RAND  97.6 POOL  61.2 | loss 0.218 T 0.030
+  EVAL it 2560: std W/L/D [2, 0, 0] | rnd-open MM2 28.5% [114, 286, 0] | sto MM2 99.0% | MM1 39.5% | score 56.8 
+[it 2560] games  691470 buf 400000 roll  0.8s | train-wr MM2  55.7 MM1  63.5 RAND  97.5 POOL  61.0 | loss 0.221 T 0.030
+[it 2565] games  692820 buf 400000 roll  0.7s | train-wr MM2  58.3 MM1  63.3 RAND  97.6 POOL  61.4 | loss 0.223 T 0.030
+[it 2570] games  694170 buf 400000 roll  0.8s | train-wr MM2  58.3 MM1  62.9 RAND  97.6 POOL  61.3 | loss 0.223 T 0.030
+[it 2575] games  695520 buf 400000 roll  0.8s | train-wr MM2  59.1 MM1  64.0 RAND  97.6 POOL  61.7 | loss 0.223 T 0.030
+  EVAL it 2580: std W/L/D [2, 0, 0] | rnd-open MM2 27.3% [109, 291, 0] | sto MM2 100.0% | MM1 43.0% | score 56.4 
+[it 2580] games  696870 buf 400000 roll  0.8s | train-wr MM2  58.8 MM1  63.5 RAND  97.9 POOL  62.0 | loss 0.222 T 0.030
+[it 2585] games  698220 buf 400000 roll  0.7s | train-wr MM2  56.8 MM1  62.0 RAND  97.7 POOL  61.9 | loss 0.221 T 0.030
+[it 2590] games  699570 buf 400000 roll  0.7s | train-wr MM2  55.4 MM1  61.5 RAND  97.8 POOL  61.9 | loss 0.220 T 0.030
+[it 2595] games  700920 buf 400000 roll  0.7s | train-wr MM2  56.3 MM1  61.7 RAND  97.8 POOL  61.7 | loss 0.222 T 0.030
+  EVAL it 2600: std W/L/D [2, 0, 0] | rnd-open MM2 28.2% [113, 287, 0] | sto MM2 99.0% | MM1 43.5% | score 56.6 
+[it 2600] games  702270 buf 400000 roll  0.8s | train-wr MM2  58.1 MM1  62.3 RAND  97.8 POOL  61.5 | loss 0.223 T 0.030
+[it 2605] games  703620 buf 400000 roll  0.9s | train-wr MM2  57.3 MM1  62.7 RAND  97.7 POOL  61.0 | loss 0.220 T 0.030
+[it 2610] games  704970 buf 400000 roll  0.8s | train-wr MM2  58.8 MM1  61.1 RAND  97.6 POOL  61.4 | loss 0.219 T 0.030
+[it 2615] games  706320 buf 400000 roll  0.7s | train-wr MM2  57.7 MM1  61.1 RAND  97.5 POOL  61.2 | loss 0.219 T 0.030
+  EVAL it 2620: std W/L/D [2, 0, 0] | rnd-open MM2 27.8% [111, 289, 0] | sto MM2 99.5% | MM1 38.5% | score 56.5 
+[it 2620] games  707670 buf 400000 roll  0.8s | train-wr MM2  58.0 MM1  61.5 RAND  97.5 POOL  61.2 | loss 0.217 T 0.030
+[it 2625] games  709020 buf 400000 roll  0.8s | train-wr MM2  58.3 MM1  62.3 RAND  97.5 POOL  61.3 | loss 0.220 T 0.030
+[it 2630] games  710370 buf 400000 roll  0.7s | train-wr MM2  56.9 MM1  61.2 RAND  97.5 POOL  60.7 | loss 0.221 T 0.030
+[it 2635] games  711720 buf 400000 roll  0.7s | train-wr MM2  56.2 MM1  61.7 RAND  97.5 POOL  59.9 | loss 0.218 T 0.030
+  EVAL it 2640: std W/L/D [2, 0, 0] | rnd-open MM2 26.5% [106, 294, 0] | sto MM2 98.5% | MM1 39.0% | score 55.4 
+[it 2640] games  713070 buf 400000 roll  0.7s | train-wr MM2  57.6 MM1  61.7 RAND  97.9 POOL  59.3 | loss 0.219 T 0.030
+[it 2645] games  714420 buf 400000 roll  0.8s | train-wr MM2  60.5 MM1  61.5 RAND  97.9 POOL  58.5 | loss 0.218 T 0.030
+[it 2650] games  715770 buf 400000 roll  0.7s | train-wr MM2  60.4 MM1  63.3 RAND  98.1 POOL  59.5 | loss 0.216 T 0.030
+[it 2655] games  717120 buf 400000 roll  0.8s | train-wr MM2  57.3 MM1  63.9 RAND  98.2 POOL  59.5 | loss 0.218 T 0.030
+  EVAL it 2660: std W/L/D [2, 0, 0] | rnd-open MM2 27.5% [110, 290, 0] | sto MM2 99.5% | MM1 42.0% | score 56.3 
+[it 2660] games  718470 buf 400000 roll  0.7s | train-wr MM2  57.5 MM1  62.9 RAND  98.3 POOL  59.3 | loss 0.217 T 0.030
+[it 2665] games  719820 buf 400000 roll  0.7s | train-wr MM2  57.9 MM1  63.5 RAND  98.1 POOL  58.7 | loss 0.222 T 0.030
+[it 2670] games  721170 buf 400000 roll  0.7s | train-wr MM2  57.3 MM1  63.6 RAND  98.3 POOL  58.5 | loss 0.215 T 0.030
+[it 2675] games  722520 buf 400000 roll  0.7s | train-wr MM2  58.3 MM1  64.1 RAND  98.3 POOL  58.3 | loss 0.219 T 0.030
+  EVAL it 2680: std W/L/D [2, 0, 0] | rnd-open MM2 28.2% [113, 287, 0] | sto MM2 99.5% | MM1 40.0% | score 56.8 
+[it 2680] games  723870 buf 400000 roll  0.7s | train-wr MM2  56.7 MM1  64.5 RAND  98.3 POOL  58.1 | loss 0.216 T 0.030
+[it 2685] games  725220 buf 400000 roll  0.8s | train-wr MM2  58.3 MM1  64.1 RAND  98.2 POOL  58.9 | loss 0.217 T 0.030
+[it 2690] games  726570 buf 400000 roll  0.7s | train-wr MM2  58.7 MM1  63.2 RAND  98.2 POOL  59.9 | loss 0.219 T 0.030
+[it 2695] games  727920 buf 400000 roll  0.7s | train-wr MM2  57.9 MM1  63.8 RAND  98.2 POOL  60.1 | loss 0.220 T 0.030
+  EVAL it 2700: std W/L/D [2, 0, 0] | rnd-open MM2 27.8% [111, 289, 0] | sto MM2 98.5% | MM1 41.5% | score 56.2 
+[it 2700] games  729270 buf 400000 roll  0.7s | train-wr MM2  60.2 MM1  63.4 RAND  98.1 POOL  61.0 | loss 0.219 T 0.030
+[it 2705] games  730620 buf 400000 roll  0.8s | train-wr MM2  58.4 MM1  63.4 RAND  98.3 POOL  61.3 | loss 0.215 T 0.030
+[it 2710] games  731970 buf 400000 roll  0.8s | train-wr MM2  54.9 MM1  64.0 RAND  98.4 POOL  61.1 | loss 0.221 T 0.030
+[it 2715] games  733320 buf 400000 roll  0.7s | train-wr MM2  53.5 MM1  63.7 RAND  98.2 POOL  61.2 | loss 0.219 T 0.030
+  EVAL it 2720: std W/L/D [2, 0, 0] | rnd-open MM2 29.0% [116, 284, 0] | sto MM2 98.5% | MM1 43.0% | score 56.9 
+[it 2720] games  734670 buf 400000 roll  0.8s | train-wr MM2  57.1 MM1  64.0 RAND  98.3 POOL  62.3 | loss 0.220 T 0.030
+[it 2725] games  736020 buf 400000 roll  0.7s | train-wr MM2  58.3 MM1  63.6 RAND  98.4 POOL  62.3 | loss 0.219 T 0.030
+[it 2730] games  737370 buf 400000 roll  0.7s | train-wr MM2  58.1 MM1  63.1 RAND  98.3 POOL  61.8 | loss 0.220 T 0.030
+[it 2735] games  738720 buf 400000 roll  0.7s | train-wr MM2  57.6 MM1  63.1 RAND  98.3 POOL  61.5 | loss 0.224 T 0.030
+  EVAL it 2740: std W/L/D [2, 0, 0] | rnd-open MM2 28.7% [115, 285, 0] | sto MM2 99.5% | MM1 44.0% | score 57.1 
+[it 2740] games  740070 buf 400000 roll  0.8s | train-wr MM2  55.6 MM1  62.8 RAND  98.3 POOL  60.9 | loss 0.217 T 0.030
+[it 2745] games  741420 buf 400000 roll  0.8s | train-wr MM2  55.8 MM1  63.3 RAND  98.2 POOL  59.9 | loss 0.221 T 0.030
+[it 2750] games  742770 buf 400000 roll  0.8s | train-wr MM2  56.5 MM1  63.7 RAND  98.2 POOL  59.0 | loss 0.219 T 0.030
+[it 2755] games  744120 buf 400000 roll  0.7s | train-wr MM2  56.3 MM1  64.4 RAND  98.1 POOL  58.5 | loss 0.220 T 0.030
+  EVAL it 2760: std W/L/D [2, 0, 0] | rnd-open MM2 27.3% [109, 291, 0] | sto MM2 97.5% | MM1 44.0% | score 55.6 
+[it 2760] games  745470 buf 400000 roll  0.8s | train-wr MM2  56.5 MM1  64.9 RAND  98.2 POOL  58.9 | loss 0.216 T 0.030
+[it 2765] games  746820 buf 400000 roll  0.7s | train-wr MM2  56.7 MM1  65.1 RAND  98.1 POOL  58.7 | loss 0.216 T 0.030
+[it 2770] games  748170 buf 400000 roll  0.7s | train-wr MM2  56.5 MM1  66.1 RAND  97.9 POOL  59.3 | loss 0.216 T 0.030
+[it 2775] games  749520 buf 400000 roll  0.8s | train-wr MM2  57.3 MM1  66.1 RAND  98.0 POOL  59.3 | loss 0.220 T 0.030
+  EVAL it 2780: std W/L/D [2, 0, 0] | rnd-open MM2 28.5% [114, 286, 0] | sto MM2 98.5% | MM1 39.0% | score 56.6 
+[it 2780] games  750870 buf 400000 roll  0.7s | train-wr MM2  57.8 MM1  64.8 RAND  97.9 POOL  59.1 | loss 0.221 T 0.030
+[it 2785] games  752220 buf 400000 roll  0.8s | train-wr MM2  58.1 MM1  64.3 RAND  98.0 POOL  59.9 | loss 0.219 T 0.030
+[it 2790] games  753570 buf 400000 roll  0.7s | train-wr MM2  58.5 MM1  63.4 RAND  98.1 POOL  59.9 | loss 0.218 T 0.030
+[it 2795] games  754920 buf 400000 roll  0.7s | train-wr MM2  59.3 MM1  63.7 RAND  98.1 POOL  59.3 | loss 0.218 T 0.030
+  EVAL it 2800: std W/L/D [2, 0, 0] | rnd-open MM2 26.8% [107, 293, 0] | sto MM2 92.0% | MM1 35.5% | score 53.6 
+[it 2800] games  756270 buf 400000 roll  0.8s | train-wr MM2  57.9 MM1  62.3 RAND  98.1 POOL  60.3 | loss 0.220 T 0.030
+[it 2805] games  757620 buf 400000 roll  0.7s | train-wr MM2  56.1 MM1  62.1 RAND  98.1 POOL  60.1 | loss 0.218 T 0.030
+[it 2810] games  758970 buf 400000 roll  0.7s | train-wr MM2  56.5 MM1  62.5 RAND  98.2 POOL  59.9 | loss 0.216 T 0.030
+[it 2815] games  760320 buf 400000 roll  0.8s | train-wr MM2  58.4 MM1  62.9 RAND  98.1 POOL  58.9 | loss 0.218 T 0.030
+  EVAL it 2820: std W/L/D [2, 0, 0] | rnd-open MM2 27.3% [109, 291, 0] | sto MM2 95.5% | MM1 41.0% | score 55.0 
+[it 2820] games  761670 buf 400000 roll  0.7s | train-wr MM2  58.0 MM1  63.7 RAND  98.1 POOL  58.3 | loss 0.218 T 0.030
+[it 2825] games  763020 buf 400000 roll  0.8s | train-wr MM2  56.7 MM1  64.1 RAND  98.3 POOL  56.7 | loss 0.218 T 0.030
+[it 2830] games  764370 buf 400000 roll  0.9s | train-wr MM2  55.9 MM1  64.0 RAND  98.3 POOL  56.6 | loss 0.219 T 0.030
+[it 2835] games  765720 buf 400000 roll  0.8s | train-wr MM2  58.8 MM1  64.7 RAND  98.3 POOL  55.7 | loss 0.212 T 0.030
+  EVAL it 2840: std W/L/D [2, 0, 0] | rnd-open MM2 27.3% [109, 291, 0] | sto MM2 96.5% | MM1 43.5% | score 55.3 
+[it 2840] games  767070 buf 400000 roll  0.8s | train-wr MM2  58.4 MM1  65.3 RAND  98.3 POOL  55.6 | loss 0.216 T 0.030
+[it 2845] games  768420 buf 400000 roll  0.8s | train-wr MM2  57.3 MM1  65.2 RAND  98.4 POOL  55.4 | loss 0.216 T 0.030
+[it 2850] games  769770 buf 400000 roll  0.7s | train-wr MM2  58.0 MM1  64.4 RAND  98.5 POOL  55.4 | loss 0.217 T 0.030
+[it 2855] games  771120 buf 400000 roll  0.8s | train-wr MM2  57.0 MM1  65.0 RAND  98.5 POOL  54.9 | loss 0.218 T 0.030
+  EVAL it 2860: std W/L/D [2, 0, 0] | rnd-open MM2 29.2% [117, 283, 0] | sto MM2 96.0% | MM1 37.0% | score 56.3 
+[it 2860] games  772470 buf 400000 roll  0.8s | train-wr MM2  57.6 MM1  64.0 RAND  98.5 POOL  55.2 | loss 0.221 T 0.030
+[it 2865] games  773820 buf 400000 roll  0.8s | train-wr MM2  57.1 MM1  63.5 RAND  98.5 POOL  55.3 | loss 0.214 T 0.030
+[it 2870] games  775170 buf 400000 roll  0.8s | train-wr MM2  57.8 MM1  63.6 RAND  98.5 POOL  55.9 | loss 0.218 T 0.030
+[it 2875] games  776520 buf 400000 roll  0.8s | train-wr MM2  58.0 MM1  63.2 RAND  98.4 POOL  56.3 | loss 0.220 T 0.030
+  EVAL it 2880: std W/L/D [2, 0, 0] | rnd-open MM2 28.7% [115, 285, 0] | sto MM2 97.5% | MM1 39.5% | score 56.5 
+[it 2880] games  777870 buf 400000 roll  0.8s | train-wr MM2  59.1 MM1  63.6 RAND  98.5 POOL  56.5 | loss 0.218 T 0.030
+[it 2885] games  779220 buf 400000 roll  0.7s | train-wr MM2  58.5 MM1  64.9 RAND  98.5 POOL  56.5 | loss 0.222 T 0.030
+[it 2890] games  780570 buf 400000 roll  0.8s | train-wr MM2  56.8 MM1  64.3 RAND  98.5 POOL  56.7 | loss 0.219 T 0.030
+[it 2895] games  781920 buf 400000 roll  0.8s | train-wr MM2  56.7 MM1  64.4 RAND  98.5 POOL  57.2 | loss 0.218 T 0.030
+  EVAL it 2900: std W/L/D [2, 0, 0] | rnd-open MM2 27.3% [109, 291, 0] | sto MM2 99.5% | MM1 37.5% | score 56.2 
+[it 2900] games  783270 buf 400000 roll  0.8s | train-wr MM2  57.5 MM1  63.8 RAND  98.3 POOL  56.9 | loss 0.216 T 0.030
+[it 2905] games  784620 buf 400000 roll  0.7s | train-wr MM2  59.8 MM1  64.2 RAND  98.2 POOL  57.8 | loss 0.220 T 0.030
+[it 2910] games  785970 buf 400000 roll  0.8s | train-wr MM2  58.6 MM1  63.6 RAND  98.3 POOL  57.9 | loss 0.219 T 0.030
+[it 2915] games  787320 buf 400000 roll  0.8s | train-wr MM2  57.2 MM1  63.1 RAND  98.1 POOL  57.3 | loss 0.218 T 0.030
+  EVAL it 2920: std W/L/D [2, 0, 0] | rnd-open MM2 27.0% [108, 292, 0] | sto MM2 98.0% | MM1 35.5% | score 55.6 
+[it 2920] games  788670 buf 400000 roll  0.8s | train-wr MM2  56.5 MM1  62.7 RAND  98.1 POOL  58.1 | loss 0.217 T 0.030
+[it 2925] games  790020 buf 400000 roll  0.9s | train-wr MM2  58.5 MM1  62.9 RAND  98.1 POOL  58.4 | loss 0.218 T 0.030
+[it 2930] games  791370 buf 400000 roll  0.9s | train-wr MM2  59.8 MM1  63.8 RAND  98.0 POOL  58.1 | loss 0.215 T 0.030
+[it 2935] games  792720 buf 400000 roll  0.7s | train-wr MM2  59.5 MM1  64.2 RAND  97.7 POOL  59.0 | loss 0.219 T 0.030
+  EVAL it 2940: std W/L/D [2, 0, 0] | rnd-open MM2 29.5% [118, 282, 0] | sto MM2 99.5% | MM1 38.0% | score 57.5 *BEST*
+[it 2940] games  794070 buf 400000 roll  0.7s | train-wr MM2  58.7 MM1  64.5 RAND  97.5 POOL  59.6 | loss 0.221 T 0.030
+[it 2945] games  795420 buf 400000 roll  0.8s | train-wr MM2  59.3 MM1  64.4 RAND  97.4 POOL  59.4 | loss 0.221 T 0.030
+[it 2950] games  796770 buf 400000 roll  0.7s | train-wr MM2  59.1 MM1  64.7 RAND  97.4 POOL  59.5 | loss 0.219 T 0.030
+[it 2955] games  798120 buf 400000 roll  0.8s | train-wr MM2  58.0 MM1  64.6 RAND  97.3 POOL  58.8 | loss 0.219 T 0.030
+  EVAL it 2960: std W/L/D [2, 0, 0] | rnd-open MM2 27.8% [111, 289, 0] | sto MM2 100.0% | MM1 39.5% | score 56.7 
+[it 2960] games  799470 buf 400000 roll  0.9s | train-wr MM2  58.3 MM1  64.5 RAND  97.2 POOL  59.5 | loss 0.218 T 0.030
+[it 2965] games  800820 buf 400000 roll  0.8s | train-wr MM2  57.7 MM1  65.0 RAND  97.3 POOL  59.6 | loss 0.220 T 0.030
+[it 2970] games  802170 buf 400000 roll  0.8s | train-wr MM2  57.2 MM1  65.7 RAND  97.1 POOL  59.8 | loss 0.220 T 0.030
+[it 2975] games  803520 buf 400000 roll  0.8s | train-wr MM2  58.0 MM1  64.9 RAND  97.1 POOL  58.8 | loss 0.224 T 0.030
+  EVAL it 2980: std W/L/D [2, 0, 0] | rnd-open MM2 30.5% [122, 278, 0] | sto MM2 99.5% | MM1 38.5% | score 58.1 *BEST*
+[it 2980] games  804870 buf 400000 roll  0.8s | train-wr MM2  59.8 MM1  64.9 RAND  97.2 POOL  58.4 | loss 0.224 T 0.030
+[it 2985] games  806220 buf 400000 roll  0.8s | train-wr MM2  59.2 MM1  64.9 RAND  96.9 POOL  58.9 | loss 0.220 T 0.030
+[it 2990] games  807570 buf 400000 roll  0.8s | train-wr MM2  57.3 MM1  65.9 RAND  96.9 POOL  58.7 | loss 0.221 T 0.030
+[it 2995] games  808920 buf 400000 roll  0.9s | train-wr MM2  57.1 MM1  65.5 RAND  96.9 POOL  57.7 | loss 0.219 T 0.030
+  EVAL it 3000: std W/L/D [2, 0, 0] | rnd-open MM2 29.0% [116, 284, 0] | sto MM2 99.0% | MM1 35.0% | score 57.1 

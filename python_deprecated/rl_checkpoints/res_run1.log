@@ -1,0 +1,363 @@
+[it    1 F1] games     360 (  541 g/s) | train MM1   4.4 MM2   nan RAND  91.8 | loss 0.338 lr 8.0e-04
+[it    5 F1] games    1800 (  711 g/s) | train MM1   6.2 MM2   nan RAND  89.3 | loss 0.303 lr 8.0e-04
+[it   10 F1] games    3600 (  744 g/s) | train MM1   6.3 MM2   nan RAND  88.6 | loss 0.318 lr 8.0e-04
+[it   15 F1] games    5400 (  632 g/s) | train MM1   5.5 MM2   nan RAND  88.2 | loss 0.333 lr 8.0e-04
+[it   20 F1] games    7200 (  694 g/s) | train MM1   5.1 MM2   nan RAND  88.1 | loss 0.330 lr 8.0e-04
+  EVAL it   20 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  14.0% [28, 172, 0] | 1ply   3.5% | MM1  31.0% | RAND  98.3% | score 8.8 *BEST*
+[it   25 F1] games    9000 (  594 g/s) | train MM1   4.9 MM2   nan RAND  89.8 | loss 0.340 lr 8.0e-04
+[it   30 F1] games   10800 (  649 g/s) | train MM1   5.8 MM2   nan RAND  89.6 | loss 0.338 lr 8.0e-04
+[it   35 F1] games   12600 (  674 g/s) | train MM1   6.0 MM2   nan RAND  89.5 | loss 0.345 lr 8.0e-04
+[it   40 F1] games   14400 (  636 g/s) | train MM1   6.8 MM2   nan RAND  89.1 | loss 0.335 lr 8.0e-04
+  EVAL it   40 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  18.0% [36, 164, 0] | 1ply   6.5% | MM1  27.0% | RAND  96.7% | score 11.8 *BEST*
+[it   45 F1] games   16200 (  619 g/s) | train MM1   6.1 MM2   nan RAND  89.9 | loss 0.342 lr 8.0e-04
+[it   50 F1] games   18000 (  666 g/s) | train MM1   6.2 MM2   nan RAND  90.3 | loss 0.339 lr 8.0e-04
+[it   55 F1] games   19800 (  659 g/s) | train MM1   6.8 MM2   nan RAND  89.8 | loss 0.351 lr 7.9e-04
+[it   60 F1] games   21600 (  683 g/s) | train MM1   6.5 MM2   nan RAND  89.1 | loss 0.346 lr 7.9e-04
+  EVAL it   60 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  17.0% [34, 166, 0] | 1ply   4.0% | MM1  26.0% | RAND  98.3% | score 10.6 
+[it   65 F1] games   23400 (  596 g/s) | train MM1   6.2 MM2   nan RAND  89.8 | loss 0.346 lr 7.9e-04
+[it   70 F1] games   25200 (  641 g/s) | train MM1   6.5 MM2   nan RAND  90.5 | loss 0.346 lr 7.9e-04
+[it   75 F1] games   27000 (  661 g/s) | train MM1   7.2 MM2   nan RAND  90.9 | loss 0.344 lr 7.9e-04
+[it   80 F1] games   28800 (  654 g/s) | train MM1   7.9 MM2   nan RAND  90.7 | loss 0.349 lr 7.9e-04
+  EVAL it   80 (F1): MM2-std [1, 1, 0] | MM2-rnd 2ply  21.0% [42, 158, 0] | 1ply   5.5% | MM1  38.0% | RAND  98.3% | score 20.7 *BEST*
+[it   85 F1] games   30600 (  606 g/s) | train MM1   7.1 MM2   nan RAND  91.9 | loss 0.345 lr 7.9e-04
+[it   90 F1] games   32400 (  639 g/s) | train MM1   6.9 MM2   nan RAND  91.7 | loss 0.345 lr 7.9e-04
+[it   95 F1] games   34200 (  644 g/s) | train MM1   6.9 MM2   nan RAND  91.9 | loss 0.351 lr 7.8e-04
+[it  100 F1] games   36000 (  604 g/s) | train MM1   8.1 MM2   nan RAND  91.2 | loss 0.347 lr 7.8e-04
+  EVAL it  100 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  17.5% [35, 165, 0] | 1ply   6.5% | MM1  26.0% | RAND  93.3% | score 11.6 
+[it  105 F1] games   37800 (  618 g/s) | train MM1   8.1 MM2   nan RAND  91.3 | loss 0.344 lr 7.8e-04
+[it  110 F1] games   39600 (  653 g/s) | train MM1   7.5 MM2   nan RAND  90.2 | loss 0.348 lr 7.8e-04
+[it  115 F1] games   41400 (  644 g/s) | train MM1   7.2 MM2   nan RAND  90.5 | loss 0.348 lr 7.8e-04
+[it  120 F1] games   43200 (  612 g/s) | train MM1   7.8 MM2   nan RAND  89.9 | loss 0.346 lr 7.8e-04
+  EVAL it  120 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  18.5% [37, 163, 0] | 1ply   6.5% | MM1  38.0% | RAND  96.7% | score 12.1 
+[it  125 F1] games   45000 (  619 g/s) | train MM1   8.7 MM2   nan RAND  89.7 | loss 0.347 lr 7.7e-04
+[it  130 F1] games   46800 (  627 g/s) | train MM1   7.2 MM2   nan RAND  90.7 | loss 0.348 lr 7.7e-04
+[it  135 F1] games   48600 (  609 g/s) | train MM1   6.9 MM2   nan RAND  91.1 | loss 0.350 lr 7.7e-04
+[it  140 F1] games   50400 (  597 g/s) | train MM1   7.1 MM2   nan RAND  91.3 | loss 0.348 lr 7.7e-04
+  EVAL it  140 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  21.0% [42, 158, 0] | 1ply   6.5% | MM1  40.0% | RAND  98.3% | score 13.5 
+[it  145 F1] games   52200 (  643 g/s) | train MM1   8.3 MM2   nan RAND  91.1 | loss 0.350 lr 7.6e-04
+[it  150 F1] games   54000 (  597 g/s) | train MM1   8.5 MM2   nan RAND  91.1 | loss 0.349 lr 7.6e-04
+[it  155 F1] games   55800 (  621 g/s) | train MM1   8.5 MM2   nan RAND  92.0 | loss 0.350 lr 7.6e-04
+[it  160 F1] games   57600 (  590 g/s) | train MM1   7.5 MM2   nan RAND  91.4 | loss 0.347 lr 7.6e-04
+  EVAL it  160 (F1): MM2-std [1, 1, 0] | MM2-rnd 2ply  19.0% [38, 162, 0] | 1ply   7.0% | MM1  30.0% | RAND  98.3% | score 20.1 
+[it  165 F1] games   59400 (  576 g/s) | train MM1   7.4 MM2   nan RAND  91.5 | loss 0.347 lr 7.5e-04
+[it  170 F1] games   61200 (  607 g/s) | train MM1   7.3 MM2   nan RAND  91.3 | loss 0.348 lr 7.5e-04
+[it  175 F1] games   63000 (  571 g/s) | train MM1   7.8 MM2   nan RAND  91.2 | loss 0.351 lr 7.5e-04
+[it  180 F1] games   64800 (  615 g/s) | train MM1   7.3 MM2   nan RAND  91.5 | loss 0.350 lr 7.5e-04
+  EVAL it  180 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  18.5% [37, 163, 0] | 1ply   6.0% | MM1  34.0% | RAND  98.3% | score 12.0 
+[it  185 F1] games   66600 (  599 g/s) | train MM1   8.2 MM2   nan RAND  91.5 | loss 0.352 lr 7.4e-04
+[it  190 F1] games   68400 (  597 g/s) | train MM1   8.5 MM2   nan RAND  91.3 | loss 0.348 lr 7.4e-04
+[it  195 F1] games   70200 (  484 g/s) | train MM1   8.0 MM2   nan RAND  91.3 | loss 0.354 lr 7.4e-04
+[it  200 F1] games   72000 (  575 g/s) | train MM1   8.3 MM2   nan RAND  92.0 | loss 0.352 lr 7.3e-04
+  EVAL it  200 (F1): MM2-std [2, 0, 0] | MM2-rnd 2ply  20.0% [40, 160, 0] | 1ply   7.0% | MM1  37.0% | RAND  98.3% | score 28.1 *BEST*
+[it  205 F1] games   73800 (  576 g/s) | train MM1   7.9 MM2   nan RAND  91.5 | loss 0.349 lr 7.3e-04
+[it  210 F1] games   75600 (  566 g/s) | train MM1   9.9 MM2   nan RAND  91.5 | loss 0.348 lr 7.3e-04
+[it  215 F1] games   77400 (  600 g/s) | train MM1  10.0 MM2   nan RAND  91.9 | loss 0.350 lr 7.2e-04
+[it  220 F1] games   79200 (  574 g/s) | train MM1   8.7 MM2   nan RAND  92.0 | loss 0.355 lr 7.2e-04
+  EVAL it  220 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  17.0% [34, 166, 0] | 1ply   7.0% | MM1  33.0% | RAND  98.3% | score 11.5 
+[it  225 F1] games   81000 (  560 g/s) | train MM1   7.5 MM2   nan RAND  91.8 | loss 0.352 lr 7.2e-04
+[it  230 F1] games   82800 (  579 g/s) | train MM1   8.2 MM2   nan RAND  91.6 | loss 0.350 lr 7.1e-04
+[it  235 F1] games   84600 (  560 g/s) | train MM1  10.2 MM2   nan RAND  91.8 | loss 0.352 lr 7.1e-04
+[it  240 F1] games   86400 (  569 g/s) | train MM1  10.2 MM2   nan RAND  91.7 | loss 0.353 lr 7.1e-04
+  EVAL it  240 (F1): MM2-std [1, 1, 0] | MM2-rnd 2ply  20.5% [41, 159, 0] | 1ply   5.0% | MM1  38.0% | RAND  96.7% | score 20.3 
+[it  245 F1] games   88200 (  544 g/s) | train MM1   9.4 MM2   nan RAND  92.1 | loss 0.353 lr 7.0e-04
+[it  250 F1] games   90000 (  594 g/s) | train MM1  10.1 MM2   nan RAND  91.7 | loss 0.356 lr 7.0e-04
+[it  255 F1] games   91800 (  575 g/s) | train MM1  11.1 MM2   nan RAND  91.5 | loss 0.353 lr 6.9e-04
+[it  260 F1] games   93600 (  554 g/s) | train MM1  11.6 MM2   nan RAND  91.3 | loss 0.355 lr 6.9e-04
+  EVAL it  260 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  22.5% [45, 155, 0] | 1ply   9.0% | MM1  40.0% | RAND  98.3% | score 15.1 
+[it  265 F1] games   95400 (  572 g/s) | train MM1  11.4 MM2   nan RAND  91.2 | loss 0.355 lr 6.9e-04
+[it  270 F1] games   97200 (  479 g/s) | train MM1  10.7 MM2   nan RAND  91.9 | loss 0.353 lr 6.8e-04
+[it  275 F1] games   99000 (  485 g/s) | train MM1  10.5 MM2   nan RAND  92.1 | loss 0.347 lr 6.8e-04
+[it  280 F1] games  100800 (  594 g/s) | train MM1  10.2 MM2   nan RAND  93.0 | loss 0.353 lr 6.7e-04
+  EVAL it  280 (F1): MM2-std [0, 2, 0] | MM2-rnd 2ply  20.0% [40, 160, 0] | 1ply   6.5% | MM1  44.0% | RAND  95.0% | score 12.9 
+[it  285 F1] games  102600 (  551 g/s) | train MM1  10.3 MM2   nan RAND  92.9 | loss 0.353 lr 6.7e-04
+[it  290 F1] games  104400 (  545 g/s) | train MM1  10.7 MM2   nan RAND  93.1 | loss 0.350 lr 6.7e-04
+Process SpawnPoolWorker-7:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-9:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-5:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-6:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-8:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-4:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-2:
+Process SpawnPoolWorker-3:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 409, in _send_bytes
+    self._send(header)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
