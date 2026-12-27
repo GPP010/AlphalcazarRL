@@ -158,7 +158,7 @@ def run_menu(screen: pygame.Surface):
 
         screen.fill(MENU_BG)
 
-        title_s = f_title.render("ALPHALCAZAR", True, TEXT_LIGHT)
+        title_s = f_title.render("ALPHALCAZAR RL", True, TEXT_LIGHT)
         screen.blit(title_s, (WIDTH // 2 - title_s.get_width() // 2, 30))
 
         if exported_agent is not None:
@@ -273,7 +273,7 @@ def play_match(screen: pygame.Surface, p1_type: str, p2_type: str, minmax_depth:
 
 def main():
     pygame.init()
-    pygame.display.set_caption("Alphalcazar")
+    pygame.display.set_caption("AlphalcazarRL")
     screen = pygame.display.set_mode((WIDTH, HEIGHT))
     while True:
         p1_type, p2_type, minmax_depth, agent = run_menu(screen)
