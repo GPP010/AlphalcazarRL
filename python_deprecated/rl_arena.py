@@ -74,7 +74,7 @@ class RLArenaApp:
         self.sim = RLSimulation(num_arenas=6, use_workers=True)
 
         pygame.init()
-        pygame.display.set_caption("Alphalcazar // RL Self-Play Lab (Apple M4)")
+        pygame.display.set_caption("AlphalcazarRL // RL Self-Play Lab (Apple M4)")
         self.screen = pygame.display.set_mode((WIN_W, WIN_H))
         self.clock = pygame.time.Clock()
 
